@@ -1,0 +1,35 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "meadow"
+    }
+  ],
+  "experience": 1.0,
+  "fermentingtime": 12000,
+  "ingredients": [
+    {
+      "item": "meadow:cheese_block"
+    },
+    {
+      "tag": "list:cheese_cultures/lactic"
+    },
+    {
+      "tag": "list:cheese_salt"
+    },
+    {
+      "item": "list:sage"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "item": "list:sage_derby_cheese_wheel"
+  },
+  "temperature": 3
+}

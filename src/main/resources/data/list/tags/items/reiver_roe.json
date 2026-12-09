@@ -30,7 +30,7 @@
     "list:koi_egg",
     "list:lobed_skipper_egg",
     "list:longjaw_coilia_egg",
-    "list:mandarin_fish_egg",
+    "list:siniperca_chuatsi_egg",
     "list:marron_crayfish_egg",
     "list:minnow_egg",
     "list:muddytop_snail_egg",
@@ -52,8 +52,15 @@
     "list:snakehead_fish_egg",
     "list:synodontis_egg",
     "list:tambaqui_egg",
-    "list:tasmanian_giant_freshwater_egg",
+    "list:tasmanian_giant_freshwater_crayfish_egg",
     "list:triple_twirl_pleco_egg",
-    "list:white_stripe_fish_egg"
+    "list:white_stripe_fish_egg",
+    "list:red_tilapia_egg",
+    "list:blue_discus_egg",
+    "list:lingcod_egg",
+    "list:midnight_carp_egg",
+    "list:sturgeon_egg",
+    "list:tiger_trout_egg",
+    "list:australia_cherax_quadricarinatus_egg"
   ]
 }

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "list:item/food/drink/beer/birra_del_borgo_duchessa"
+  }
+}

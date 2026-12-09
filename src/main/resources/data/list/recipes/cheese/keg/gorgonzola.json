@@ -1,0 +1,40 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "meadow"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "youkaishomecoming"
+    }
+  ],
+  "experience": 1.0,
+  "fermentingtime": 18000,
+  "ingredients": [
+    {
+      "item": "meadow:cheese_block"
+    },
+    {
+      "tag": "list:cheese_cultures/blue_mold"
+    },
+    {
+      "tag": "list:cheese_salt"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "item": "list:gorgonzola_cheese_wheel"
+  },
+  "temperature": 2,
+  "basefluid": {
+    "count": 250,
+    "fluid": "youkaishomecoming:cream"
+  }
+}

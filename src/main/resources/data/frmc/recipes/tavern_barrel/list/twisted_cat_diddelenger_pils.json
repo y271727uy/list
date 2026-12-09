@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "kaleidoscope_tavern"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ],
+  "type": "kaleidoscope_tavern:barrel",
+  "fluid": "brewinandchewin:beer",
+  "ingredients": [
+    {
+      "item": "list:special_wheat_flour"
+    },
+    {
+      "item": "list:long_grain_rice_panicle"
+    },
+    {
+      "tag": "list:hops"
+    }
+  ],
+  "carrier": {
+    "item": "brewinandchewin:tankard"
+  },
+  "result": {
+    "item": "list:twisted_cat_diddelenger_pils"
+  },
+  "unit_time": 9000
+}

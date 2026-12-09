@@ -1,0 +1,29 @@
+{
+  "type": "list:fish_pond",
+  "ingredients": [
+    {
+      "item": "list:australia_cherax_quadricarinatus_egg"
+    },
+    {
+      "tag": "list:advanced_meat_feed"
+    }
+  ],
+  "isLava": false,
+  "results": [
+    {
+      "count": 1,
+      "item": "list:australia_cherax_quadricarinatus"
+    },
+    {
+      "count": 1,
+      "chance": 0.5,
+      "item": "list:australia_cherax_quadricarinatus_egg"
+    },
+    {
+      "count": 1,
+      "chance": 0.5,
+      "item": "list:australia_cherax_quadricarinatus_egg"
+    }
+  ],
+  "time": 3200
+}

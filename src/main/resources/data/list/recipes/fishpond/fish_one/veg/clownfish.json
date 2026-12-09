@@ -1,0 +1,24 @@
+{
+  "type": "list:fish_pond",
+  "ingredients": [
+    {
+      "item": "list:clownfish_egg"
+    },
+    {
+      "tag": "list:sea_veg"
+    }
+  ],
+  "isLava": false,
+  "results": [
+    {
+      "count": 1,
+      "item": "list:clownfish"
+    },
+    {
+      "count": 1,
+      "chance": 0.05,
+      "item": "list:clownfish_egg"
+    }
+  ],
+  "time": 3200
+}

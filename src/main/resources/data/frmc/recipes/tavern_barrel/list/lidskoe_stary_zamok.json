@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "kaleidoscope_tavern"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ],
+  "type": "kaleidoscope_tavern:barrel",
+  "fluid": "brewinandchewin:beer",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "tag": "list:hops"
+    }
+  ],
+  "carrier": {
+    "item": "brewinandchewin:tankard"
+  },
+  "result": {
+    "item": "list:lidskoe_stary_zamok"
+  },
+  "unit_time": 6000
+}

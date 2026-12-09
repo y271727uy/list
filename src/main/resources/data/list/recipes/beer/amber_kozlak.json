@@ -1,0 +1,35 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ],
+  "basefluid": {
+    "count": 1000,
+    "fluid": "minecraft:water"
+  },
+  "experience": 1.0,
+  "fermentingtime": 18000,
+  "ingredients": [
+    {
+      "item": "list:malted_bread"
+    },
+    {
+      "item": "list:barley_dough"
+    },
+    {
+      "tag": "list:hops"
+    },
+    {
+      "item": "brewinandchewin:beer"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "count": 1,
+    "item": "list:amber_kozlak"
+  },
+  "temperature": 2
+}

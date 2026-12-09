@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "list:item/food/drink/beer/bfm_labbaye_de_saint_bon_chien"
+  }
+}

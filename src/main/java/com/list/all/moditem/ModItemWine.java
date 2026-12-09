@@ -40,7 +40,6 @@ public class ModItemWine {
     public static final ItemEntry<WineItem> GEARO_BERRY_WINE = wine("gearo_berry_wine", 0xFFC77C42); // vintagedelight:gearo_berry
     public static final ItemEntry<WineItem> SPONGEKIN_WINE = wine("spongekin_wine", 0xFFD8AE66); // bountifulfares:spongekin
     public static final ItemEntry<WineItem> CANTALOUPE_WINE = wine("cantaloupe_wine", 0xFFEDA35D); // delightful:cantaloupe
-    public static final ItemEntry<WineItem> MINI_MELON_WINE = wine("mini_melon_wine", 0xFFDA7378); // delightful:mini_melon
     public static final ItemEntry<WineItem> CLOUD_BERRY_WINE = wine("cloud_berry_wine", 0xFFC6D9EC); // delighto_flight:cloud_berries
     public static final ItemEntry<WineItem> SALMONBERRY_WINE = wine("salmonberry_wine", 0xFFE68A50); // delightful:salmonberries
     public static final ItemEntry<WineItem> ACAI_WINE = wine("acai_wine", 0xFF87397B); // braziliandelight:acai_berries
@@ -104,6 +103,25 @@ public class ModItemWine {
     public static final ItemEntry<WineItem> WANING_CRESCENT_SILVERMELON_WINE = wine("waning_crescent_silvermelon_wine", 0xFF9DB3DE); // delighto_flight:waning_crescent_silvermelon
     public static final ItemEntry<WineItem> SILVERMELON_WINE = wine("silvermelon_wine", 0xFFBAC9E2); // delighto_flight:waxing_crescent_silvermelon
 
+    // 其他联动水果。
+    public static final ItemEntry<WineItem> SLOE_BERRY_WINE = wine("sloe_berry_wine", 0xFF4B4382); // extravagantdelight:sloe_berries
+    public static final ItemEntry<WineItem> ELDERBERRY_WINE = wine("elderberry_wine", 0xFF623D70); // bountifulfares:elderberries
+    public static final ItemEntry<WineItem> LAPISBERRY_WINE = wine("lapisberry_wine", 0xFF0F52BA); // bountifulfares:lapisberries
+    public static final ItemEntry<WineItem> RASPBERRY_WINE = wine("raspberry_wine", 0xFFE30B5D); // hearthandharvest:raspberry
+    public static final ItemEntry<WineItem> MUSCADINE_GRAPE_WINE = wine("muscadine_grape_wine", 0xFF804885); // extravagantdelight:muscadine_grapes
+    public static final ItemEntry<WineItem> MUSCAT_GRAPE_WINE = wine("muscat_grape_wine", 0xFFAACE62); // manors_bounty:muscat_grape
+    public static final ItemEntry<WineItem> BLACK_GRAPE_WINE = wine("black_grape_wine", 0xFF44245C); // youkaishomecoming:black_grape
+    public static final ItemEntry<WineItem> MEMBRILLO_WINE = wine("membrillo_wine", 0xFFE8A74B); // argentinas_delight:membrillo
+    public static final ItemEntry<WineItem> PLUM_WINE = wine("plum_wine", 0xFF8E4585); // bountifulfares:plum
+    public static final ItemEntry<WineItem> PEACH_WINE = wine("peach_wine", 0xFFFFB6C1); // fruitsdelight:peach
+    public static final ItemEntry<WineItem> HIMEKAIDO_WINE = wine("himekaido_wine", 0xFFFFAFAF); // immortalers_delight:himekaido
+    public static final ItemEntry<WineItem> CHERRY_WINE = wine("cherry_wine", 0xFFA83648); // vinery:cherry
+    public static final ItemEntry<WineItem> GRAPEFRUIT_WINE = wine("grapefruit_wine", 0xFFFF6347); // manors_bounty:grapefruit
+    public static final ItemEntry<WineItem> BLACK_OLIVE_WINE = wine("black_olive_wine", 0xFF51434F); // manors_bounty:black_olive_fruit
+    public static final ItemEntry<WineItem> STARFRUIT_WINE = wine("starfruit_wine", 0xFFF2CD51); // manors_bounty:starfruit
+    public static final ItemEntry<WineItem> PEARLIPEARL_WINE = wine("pearlipearl_wine", 0xFFD2B48C); // immortalers_delight:pearlipearl
+    public static final ItemEntry<WineItem> FIZZ_FRUIT_WINE = wine("fizz_fruit_wine", 0xFF61CEBB); // vital_herbs:fizz_fruit
+
     // List 自带的果类作物。
     public static final ItemEntry<WineItem> ANCIENT_FRUIT_WINE = wine("ancient_fruit_wine", 0xFF5C9CA5); // list:ancient_fruit
     public static final ItemEntry<WineItem> GEMBERRY_WINE = wine("gemberry_wine", 0xFFC85076); // list:gemberry
@@ -130,7 +148,6 @@ public class ModItemWine {
     public static final ItemEntry<WineItem> GROS_MICHEL_BANANA_WINE = wine("gros_michel_banana_wine", 0xFFE4C55C); // list:gros_michel_banana
     public static final ItemEntry<WineItem> KENT_MANGO_WINE = wine("kent_mango_wine", 0xFFEABB55); // list:kent_mango
     public static final ItemEntry<WineItem> NEBBIOLO_GRAPE_WINE = wine("nebbiolo_grape_wine", 0xFF8C456D); // list:nebbiolo_grape
-    public static final ItemEntry<WineItem> DWARF_COCONUT_FRUIT_WINE = wine("dwarf_coconut_fruit_wine", 0xFFD9C3A0); // list:dwarf_coconut_fruit
     public static final ItemEntry<WineItem> RED_PINEAPPLE_WINE = wine("red_pineapple_wine", 0xFFD77C63); // list:red_pineapple
     public static final ItemEntry<WineItem> TAIWAN_GREEN_PINEAPPLE_WINE = wine("taiwan_green_pineapple_wine", 0xFFC6C35E); // list:taiwan_green_pineapple
     public static final ItemEntry<WineItem> PERFUME_PINEAPPLE_WINE = wine("perfume_pineapple_wine", 0xFFEBCF67); // list:perfume_pineapple
@@ -144,10 +161,10 @@ public class ModItemWine {
     public static final ItemEntry<WineItem> SMALL_LIME_WINE = wine("small_lime_wine", 0xFFA1BC4A); // list:small_lime
     public static final ItemEntry<WineItem> GUIWEI_LITCHI_WINE = wine("guiwei_litchi_wine", 0xFFDE878D); // list:guiwei_litchi
     public static final ItemEntry<WineItem> LITCHI_KING_WINE = wine("litchi_king_wine", 0xFFD76177); // list:litchi_king
-    public static final ItemEntry<WineItem> BLACK_BEAUTY_MELON_WINE = wine("black_beauty_melon_wine", 0xFFD35869); // list:black_beauty_melon
-    public static final ItemEntry<WineItem> GEM_MELON_WINE = wine("gem_melon_wine", 0xFFD2A26C); // list:gem_melon
-    public static final ItemEntry<WineItem> FROST_MELON_WINE = wine("frost_melon_wine", 0xFFA5D5E7); // list:frost_melon
-    public static final ItemEntry<WineItem> QI_MELON_WINE = wine("qi_melon_wine", 0xFF698CC8); // list:qi_melon
+    public static final ItemEntry<WineItem> BLACK_BEAUTY_MELON_WINE = wine("black_beauty_melon_wine", 0xFFD35869); // list:black_beauty_melon_slice
+    public static final ItemEntry<WineItem> GEM_MELON_WINE = wine("gem_melon_wine", 0xFFD2A26C); // list:gem_melon_slice
+    public static final ItemEntry<WineItem> FROST_MELON_WINE = wine("frost_melon_wine", 0xFFA5D5E7); // list:frost_melon_slice
+    public static final ItemEntry<WineItem> QI_MELON_WINE = wine("qi_melon_wine", 0xFF698CC8); // list:qi_fruit_slice
 
     private static ItemEntry<WineItem> wine(String name, int color) {
         return REGISTRATE.item(name, properties -> new WineItem(properties, color))

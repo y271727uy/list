@@ -299,6 +299,26 @@ public class ModItems {
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/crustacean/river_crab")))
             .register();
 
+    //蓝龙虾
+    public static final ItemEntry<Item> BLUE_LOBSTER = REGISTRATE
+            .item("blue_lobster", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/crustacean/blue_lobster")))
+            .register();
+
+    //锦绣龙虾
+    public static final ItemEntry<Item> MARBLED_LOBSTER = REGISTRATE
+            .item("marbled_lobster", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/crustacean/marbled_lobster")))
+            .register();
+
     //深海鳌虾
     public static final ItemEntry<Item> DEEP_SEA_STAG_SHRIMP = REGISTRATE
             .item("deep-sea_stag_shrimp", Item::new)
@@ -456,7 +476,6 @@ public class ModItems {
                     .build()))
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/checkerboard_wrasse")))
             .register();
-/*
     //海鳗
     public static final ItemEntry<Item> MORAY_EEL = REGISTRATE
             .item("moray_eel", Item::new)
@@ -466,7 +485,6 @@ public class ModItems {
                     .build()))
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/moray_eel")))
             .register();
-*/
 
     //鲅鱼
     public static final ItemEntry<Item> SPANISH_MACKEREL = REGISTRATE
@@ -617,7 +635,6 @@ public class ModItems {
                     .build()))
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/horseface_fish")))
             .register();
-/*
     //黄鳝
     public static final ItemEntry<Item> RICE_PADDY_EEL = REGISTRATE
             .item("rice_paddy_eel", Item::new)
@@ -627,7 +644,6 @@ public class ModItems {
                     .build()))
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/rice_paddy_eel")))
             .register();
-*/
 
     //鲽鱼
     public static final ItemEntry<Item> FLUKE = REGISTRATE
@@ -779,7 +795,17 @@ public class ModItems {
                     .build()))
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/white_stripe_fish")))
             .register();
-/*
+    //红罗非鱼
+    public static final ItemEntry<Item> RED_TILAPIA = REGISTRATE
+            .item("red_tilapia", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/red_tilapia")))
+            .lang("Red Tilapia")
+            .register();
+
     //赤魟
     public static final ItemEntry<Item> RED_STINGRAY = REGISTRATE
             .item("red_stingray", Item::new)
@@ -789,7 +815,6 @@ public class ModItems {
                     .build()))
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/red_stingray")))
             .register();
-*/
 
     //针鱼
     public static final ItemEntry<Item> NEEDLEFISH = REGISTRATE
@@ -801,7 +826,7 @@ public class ModItems {
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/needlefish")))
             .register();
 
-    //龙利鱼
+    //鲽鱼
     public static final ItemEntry<Item> SOLE_FISH = REGISTRATE
             .item("sole_fish", Item::new)
             .properties(p -> p.food(new FoodProperties.Builder()
@@ -809,6 +834,28 @@ public class ModItems {
                     .saturationMod(0.3f)
                     .build()))
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/sole_fish")))
+            .register();
+
+    //龙利鱼
+    public static final ItemEntry<Item> TONGUE_SOLE = REGISTRATE
+            .item("tongue_sole", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/tongue_sole")))
+            .lang("Tongue Sole")
+            .register();
+
+    //小丑鱼
+    public static final ItemEntry<Item> CLOWNFISH = REGISTRATE
+            .item("clownfish", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/clownfish")))
+            .lang("Clownfish")
             .register();
 
     //青花鱼
@@ -830,7 +877,6 @@ public class ModItems {
                     .build()))
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/chinese_perch")))
             .register();
-/*
     //带鱼
     public static final ItemEntry<Item> HAIRTAIL = REGISTRATE
             .item("hairtail", Item::new)
@@ -849,6 +895,116 @@ public class ModItems {
                     .saturationMod(0.3f)
                     .build()))
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/lifeafter/fish/chum_salmon")))
+            .register();
+
+    // 蓝铁饼鱼
+    public static final ItemEntry<Item> BLUE_DISCUS = REGISTRATE
+            .item("blue_discus", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/stardewvalley/blue_discus")))
+            .register();
+
+    // 蛇齿单线鱼
+    public static final ItemEntry<Item> LINGCOD = REGISTRATE
+            .item("lingcod", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/stardewvalley/lingcod")))
+            .register();
+
+    // 狮子鱼
+    public static final ItemEntry<Item> LIONFISH = REGISTRATE
+            .item("lionfish", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/stardewvalley/lionfish")))
+            .register();
+
+    // 午夜鲤鱼
+    public static final ItemEntry<Item> MIDNIGHT_CARP = REGISTRATE
+            .item("midnight_carp", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/stardewvalley/midnight_carp")))
+            .register();
+
+    // 午夜鱿鱼
+    public static final ItemEntry<Item> MIDNIGHT_SQUID = REGISTRATE
+            .item("midnight_squid", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/stardewvalley/midnight_squid")))
+            .register();
+
+    // 紫刺参
+    public static final ItemEntry<Item> PURPLE_SEA_CUCUMBER = REGISTRATE
+            .item("purple_sea_cucumber", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/stardewvalley/purple_sea_cucumber")))
+            .register();
+
+    // 红鲻鱼
+    public static final ItemEntry<Item> RED_MULLET = REGISTRATE
+            .item("red_mullet", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/stardewvalley/red_mullet")))
+            .register();
+
+    // 赫氏刺参
+    public static final ItemEntry<Item> STICHOPUS_HERRMANNI = REGISTRATE
+            .item("stichopus_herrmanni", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/stardewvalley/stichopus_herrmanni")))
+            .register();
+
+    // 黄貂鱼
+    public static final ItemEntry<Item> STINGRAY = REGISTRATE
+            .item("stingray", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/stardewvalley/stingray")))
+            .register();
+
+    // 鲟鱼
+    public static final ItemEntry<Item> STURGEON = REGISTRATE
+            .item("sturgeon", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/stardewvalley/sturgeon")))
+            .register();
+
+    // 虎纹鳟鱼
+    public static final ItemEntry<Item> TIGER_TROUT = REGISTRATE
+            .item("tiger_trout", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish/stardewvalley/tiger_trout")))
             .register();
 /*
             //乌翅真鲨
@@ -1139,7 +1295,7 @@ public class ModItems {
 
 //塔斯马尼亚巨型淡水龙虾卵
     public static final ItemEntry<EggItem>  = REGISTRATE
-            .item("tasmanian_giant_freshwater_egg", p -> new EggItem(p, ))
+            .item("tasmanian_giant_freshwater_crayfish_egg", p -> new EggItem(p, ))
             .properties(p -> p.food(new FoodProperties.Builder()
                     .nutrition(1)
                     .saturationMod(0.3f)
@@ -1182,7 +1338,7 @@ public class ModItems {
 public static final ItemEntry<EggItem> CRAYFISH_EGG = ModItemsEgg.CRAYFISH_EGG;
 
     // 塔斯马尼亚巨型淡水龙虾卵（Astacopsis gouldi）
-    public static final ItemEntry<EggItem> TASMANIAN_GIANT_FRESHWATER_EGG = ModItemsEgg.TASMANIAN_GIANT_FRESHWATER_EGG;
+    public static final ItemEntry<EggItem> TASMANIAN_GIANT_FRESHWATER_CRAYFISH_EGG = ModItemsEgg.TASMANIAN_GIANT_FRESHWATER_CRAYFISH_EGG;
 
     // 墨累河白刺鳌虾卵（Euastacus armatus）
     public static final ItemEntry<EggItem> EUASTACUS_ARMATUS_EGG = ModItemsEgg.EUASTACUS_ARMATUS_EGG;
@@ -1867,15 +2023,6 @@ public static final ItemEntry<Item> CRYSTAL_FRUIT = REGISTRATE
                 .build()))
         .register();
 
-// 人心果
-public static final ItemEntry<Item> HEART_FRUIT = REGISTRATE
-        .item("heart_fruit", Item::new)
-        .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fruit/stardewvalley/heart_fruit")))
-        .properties(p -> p.food(new FoodProperties.Builder()
-                .nutrition(3)
-                .saturationMod(1.2f)
-                .build()))
-        .register();
 /*
 // 罗汉橙
 public static final ItemEntry<Item> LUOHAN_ORANGE = REGISTRATE
@@ -1907,15 +2054,6 @@ public static final ItemEntry<Item> AMERICAN_RASPBERRY = REGISTRATE
                 .build()))
         .register();
 */
-// 菇娘果
-public static final ItemEntry<Item> MUSHROOM_BERRY = REGISTRATE
-        .item("mushroom_berry", Item::new)
-        .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fruit/stardewvalley/mushroom_berry")))
-        .properties(p -> p.food(new FoodProperties.Builder()
-                .nutrition(3)
-                .saturationMod(1.2f)
-                .build()))
-        .register();
 /*
 // 面包果
 public static final ItemEntry<Item> BREADFRUIT = REGISTRATE
@@ -2209,9 +2347,9 @@ public static final ItemEntry<Item> SWEET_CORN = REGISTRATE
                 .build()))
         .register();
 
-public static final ItemEntry<Item> LONG_GRAIN_RICE = REGISTRATE
-            .item("long_grain_rice", Item::new)
-            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/gtfo/crop/long_grain_rice")))
+public static final ItemEntry<Item> LONG_GRAIN_RICE_PANICLE = REGISTRATE
+            .item("long_grain_rice_panicle", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/gtfo/crop/long_grain_rice_panicle")))
             .register();
 
 public static final ItemEntry<Item> DWARF_COCONUT_FRUIT = REGISTRATE
@@ -4304,16 +4442,6 @@ public static final ItemEntry<Item> SALAMI_SLICES = REGISTRATE
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/italian_delight/salami_slices")))
             .register();
 
-public static final ItemEntry<DrinkItem> BERRY_WINE = REGISTRATE
-            .item("berry_wine", DrinkItem::new)
-            .properties(p -> p.food(new FoodProperties.Builder()
-                    .nutrition(3)
-                    .saturationMod(2.3f) .build()))
-            .model((ctx, provider) -> provider
-            .generated(ctx::get, provider
-            .modLoc("item/food/italian_delight/berry_wine")))
-    .register();
-
 public static final ItemEntry<DrinkItem> DRAGONBORN_WINE = REGISTRATE
             .item("dragonborn_wine", DrinkItem::new)
             .properties(p -> p.food(new FoodProperties.Builder()
@@ -4728,6 +4856,582 @@ public static final ItemEntry<Item> GORGONZOLA_CHEESE_SLICE = REGISTRATE
                     .saturationMod(0.3f)
                     .build()))
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/gtfo/gorgonzola_cheese_slice")))
+            .register();
+
+//卡苏马苏奶酪轮
+public static final ItemEntry<Item> CASU_MARZU_CHEESE_WHEEL = REGISTRATE
+            .item("casu_marzu_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/casu_marzu_cheese_wheel")))
+            .register();
+
+//卡苏马苏奶酪片
+public static final ItemEntry<Item> CASU_MARZU_CHEESE_SLICE = REGISTRATE
+            .item("casu_marzu_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/casu_marzu_cheese_slice")))
+            .register();
+
+//螨虫奶酪轮
+public static final ItemEntry<Item> MILBENKASE_CHEESE_WHEEL = REGISTRATE
+            .item("milbenkase_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/milbenkase_cheese_wheel")))
+            .register();
+
+//螨虫奶酪片
+public static final ItemEntry<Item> MILBENKASE_CHEESE_SLICE = REGISTRATE
+            .item("milbenkase_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/milbenkase_cheese_slice")))
+            .register();
+
+//老布洛涅奶酪轮
+public static final ItemEntry<Item> VIEUX_BOULOGNE_CHEESE_WHEEL = REGISTRATE
+            .item("vieux_boulogne_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/vieux_boulogne_cheese_wheel")))
+            .register();
+
+//老布洛涅奶酪片
+public static final ItemEntry<Item> VIEUX_BOULOGNE_CHEESE_SLICE = REGISTRATE
+            .item("vieux_boulogne_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/vieux_boulogne_cheese_slice")))
+            .register();
+
+//木炭切达奶酪轮
+public static final ItemEntry<Item> CHARCOAL_CHEDDAR_CHEESE_WHEEL = REGISTRATE
+            .item("charcoal_cheddar_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/charcoal_cheddar_cheese_wheel")))
+            .register();
+
+//木炭切达奶酪片
+public static final ItemEntry<Item> CHARCOAL_CHEDDAR_CHEESE_SLICE = REGISTRATE
+            .item("charcoal_cheddar_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/charcoal_cheddar_cheese_slice")))
+            .register();
+
+//沙布齐格奶酪轮
+public static final ItemEntry<Item> SCHABZIGER_CHEESE_WHEEL = REGISTRATE
+            .item("schabziger_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/schabziger_cheese_wheel")))
+            .register();
+
+//沙布齐格奶酪片
+public static final ItemEntry<Item> SCHABZIGER_CHEESE_SLICE = REGISTRATE
+            .item("schabziger_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/schabziger_cheese_slice")))
+            .register();
+
+//米莫莱特奶酪轮
+public static final ItemEntry<Item> MIMOLETTE_CHEESE_WHEEL = REGISTRATE
+            .item("mimolette_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/mimolette_cheese_wheel")))
+            .register();
+
+//米莫莱特奶酪片
+public static final ItemEntry<Item> MIMOLETTE_CHEESE_SLICE = REGISTRATE
+            .item("mimolette_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/mimolette_cheese_slice")))
+            .register();
+
+//柴郡奶酪轮
+public static final ItemEntry<Item> CHESHIRE_CHEESE_WHEEL = REGISTRATE
+            .item("cheshire_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/cheshire_cheese_wheel")))
+            .register();
+
+//柴郡奶酪片
+public static final ItemEntry<Item> CHESHIRE_CHEESE_SLICE = REGISTRATE
+            .item("cheshire_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/cheshire_cheese_slice")))
+            .register();
+
+//兰开夏奶酪轮
+public static final ItemEntry<Item> LANCASHIRE_CHEESE_WHEEL = REGISTRATE
+            .item("lancashire_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/lancashire_cheese_wheel")))
+            .register();
+
+//兰开夏奶酪片
+public static final ItemEntry<Item> LANCASHIRE_CHEESE_SLICE = REGISTRATE
+            .item("lancashire_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/lancashire_cheese_slice")))
+            .register();
+
+//双层格洛斯特奶酪轮
+public static final ItemEntry<Item> DOUBLE_GLOUCESTER_CHEESE_WHEEL = REGISTRATE
+            .item("double_gloucester_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/double_gloucester_cheese_wheel")))
+            .register();
+
+//双层格洛斯特奶酪片
+public static final ItemEntry<Item> DOUBLE_GLOUCESTER_CHEESE_SLICE = REGISTRATE
+            .item("double_gloucester_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/double_gloucester_cheese_slice")))
+            .register();
+
+//斯蒂尔顿奶酪轮
+public static final ItemEntry<Item> STILTON_CHEESE_WHEEL = REGISTRATE
+            .item("stilton_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/stilton_cheese_wheel")))
+            .register();
+
+//斯蒂尔顿奶酪片
+public static final ItemEntry<Item> STILTON_CHEESE_SLICE = REGISTRATE
+            .item("stilton_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/stilton_cheese_slice")))
+            .register();
+
+//温斯利代尔奶酪轮
+public static final ItemEntry<Item> WENSLEYDALE_CHEESE_WHEEL = REGISTRATE
+            .item("wensleydale_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/wensleydale_cheese_wheel")))
+            .register();
+
+//温斯利代尔奶酪片
+public static final ItemEntry<Item> WENSLEYDALE_CHEESE_SLICE = REGISTRATE
+            .item("wensleydale_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/wensleydale_cheese_slice")))
+            .register();
+
+//普勒奶酪轮
+public static final ItemEntry<Item> PULE_CHEESE_WHEEL = REGISTRATE
+            .item("pule_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/pule_cheese_wheel")))
+            .register();
+
+//普勒奶酪片
+public static final ItemEntry<Item> PULE_CHEESE_SLICE = REGISTRATE
+            .item("pule_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/pule_cheese_slice")))
+            .register();
+
+//驼鹿奶酪轮
+public static final ItemEntry<Item> MOOSE_CHEESE_WHEEL = REGISTRATE
+            .item("moose_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/moose_cheese_wheel")))
+            .register();
+
+//驼鹿奶酪片
+public static final ItemEntry<Item> MOOSE_CHEESE_SLICE = REGISTRATE
+            .item("moose_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/moose_cheese_slice")))
+            .register();
+
+//布里·德·莫奶酪轮
+public static final ItemEntry<Item> BRIE_DE_MEAUX_CHEESE_WHEEL = REGISTRATE
+            .item("brie_de_meaux_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/brie_de_meaux_cheese_wheel")))
+            .register();
+
+//布里·德·莫奶酪片
+public static final ItemEntry<Item> BRIE_DE_MEAUX_CHEESE_SLICE = REGISTRATE
+            .item("brie_de_meaux_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/brie_de_meaux_cheese_slice")))
+            .register();
+
+//布里·德·默伦奶酪轮
+public static final ItemEntry<Item> BRIE_DE_MELUN_CHEESE_WHEEL = REGISTRATE
+            .item("brie_de_melun_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/brie_de_melun_cheese_wheel")))
+            .register();
+
+//布里·德·默伦奶酪片
+public static final ItemEntry<Item> BRIE_DE_MELUN_CHEESE_SLICE = REGISTRATE
+            .item("brie_de_melun_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/brie_de_melun_cheese_slice")))
+            .register();
+
+//莫尔比耶奶酪轮
+public static final ItemEntry<Item> MORBIER_CHEESE_WHEEL = REGISTRATE
+            .item("morbier_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/morbier_cheese_wheel")))
+            .register();
+
+//莫尔比耶奶酪片
+public static final ItemEntry<Item> MORBIER_CHEESE_SLICE = REGISTRATE
+            .item("morbier_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/morbier_cheese_slice")))
+            .register();
+
+//埃普瓦斯奶酪轮
+public static final ItemEntry<Item> EPOISSES_CHEESE_WHEEL = REGISTRATE
+            .item("epoisses_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/epoisses_cheese_wheel")))
+            .register();
+
+//埃普瓦斯奶酪片
+public static final ItemEntry<Item> EPOISSES_CHEESE_SLICE = REGISTRATE
+            .item("epoisses_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/epoisses_cheese_slice")))
+            .register();
+
+//洛克福奶酪轮
+public static final ItemEntry<Item> ROQUEFORT_CHEESE_WHEEL = REGISTRATE
+            .item("roquefort_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/roquefort_cheese_wheel")))
+            .register();
+
+//洛克福奶酪片
+public static final ItemEntry<Item> ROQUEFORT_CHEESE_SLICE = REGISTRATE
+            .item("roquefort_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/roquefort_cheese_slice")))
+            .register();
+
+//孔泰奶酪轮
+public static final ItemEntry<Item> COMTE_CHEESE_WHEEL = REGISTRATE
+            .item("comte_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/comte_cheese_wheel")))
+            .register();
+
+//孔泰奶酪片
+public static final ItemEntry<Item> COMTE_CHEESE_SLICE = REGISTRATE
+            .item("comte_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/comte_cheese_slice")))
+            .register();
+
+//红莱斯特奶酪轮
+public static final ItemEntry<Item> RED_LEICESTER_CHEESE_WHEEL = REGISTRATE
+            .item("red_leicester_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/red_leicester_cheese_wheel")))
+            .register();
+
+//红莱斯特奶酪片
+public static final ItemEntry<Item> RED_LEICESTER_CHEESE_SLICE = REGISTRATE
+            .item("red_leicester_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/red_leicester_cheese_slice")))
+            .register();
+
+//鼠尾草德比奶酪轮
+public static final ItemEntry<Item> SAGE_DERBY_CHEESE_WHEEL = REGISTRATE
+            .item("sage_derby_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/sage_derby_cheese_wheel")))
+            .register();
+
+//鼠尾草德比奶酪片
+public static final ItemEntry<Item> SAGE_DERBY_CHEESE_SLICE = REGISTRATE
+            .item("sage_derby_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/sage_derby_cheese_slice")))
+            .register();
+
+//洪堡雾奶酪轮
+public static final ItemEntry<Item> HUMBOLDT_FOG_CHEESE_WHEEL = REGISTRATE
+            .item("humboldt_fog_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/humboldt_fog_cheese_wheel")))
+            .register();
+
+//洪堡雾奶酪片
+public static final ItemEntry<Item> HUMBOLDT_FOG_CHEESE_SLICE = REGISTRATE
+            .item("humboldt_fog_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/humboldt_fog_cheese_slice")))
+            .register();
+
+//瓦朗赛奶酪轮
+public static final ItemEntry<Item> VALENCAY_CHEESE_WHEEL = REGISTRATE
+            .item("valencay_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/valencay_cheese_wheel")))
+            .register();
+
+//瓦朗赛奶酪片
+public static final ItemEntry<Item> VALENCAY_CHEESE_SLICE = REGISTRATE
+            .item("valencay_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/valencay_cheese_slice")))
+            .register();
+
+//圣莫尔德图赖讷奶酪轮
+public static final ItemEntry<Item> SAINTE_MAURE_DE_TOURAINE_CHEESE_WHEEL = REGISTRATE
+            .item("sainte_maure_de_touraine_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/sainte_maure_de_touraine_cheese_wheel")))
+            .register();
+
+//圣莫尔德图赖讷奶酪片
+public static final ItemEntry<Item> SAINTE_MAURE_DE_TOURAINE_CHEESE_SLICE = REGISTRATE
+            .item("sainte_maure_de_touraine_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/sainte_maure_de_touraine_cheese_slice")))
+            .register();
+
+//泰特德莫讷奶酪轮
+public static final ItemEntry<Item> TETE_DE_MOINE_CHEESE_WHEEL = REGISTRATE
+            .item("tete_de_moine_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/tete_de_moine_cheese_wheel")))
+            .register();
+
+//泰特德莫讷奶酪片
+public static final ItemEntry<Item> TETE_DE_MOINE_CHEESE_SLICE = REGISTRATE
+            .item("tete_de_moine_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/tete_de_moine_cheese_slice")))
+            .register();
+
+//曼切戈奶酪轮
+public static final ItemEntry<Item> MANCHEGO_CHEESE_WHEEL = REGISTRATE
+            .item("manchego_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/manchego_cheese_wheel")))
+            .register();
+
+//曼切戈奶酪片
+public static final ItemEntry<Item> MANCHEGO_CHEESE_SLICE = REGISTRATE
+            .item("manchego_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/manchego_cheese_slice")))
+            .register();
+
+//奥苏伊拉蒂奶酪轮
+public static final ItemEntry<Item> OSSAU_IRATY_CHEESE_WHEEL = REGISTRATE
+            .item("ossau_iraty_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/ossau_iraty_cheese_wheel")))
+            .register();
+
+//奥苏伊拉蒂奶酪片
+public static final ItemEntry<Item> OSSAU_IRATY_CHEESE_SLICE = REGISTRATE
+            .item("ossau_iraty_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/ossau_iraty_cheese_slice")))
+            .register();
+
+//布鲁诺斯特奶酪轮
+public static final ItemEntry<Item> BRUNOST_CHEESE_WHEEL = REGISTRATE
+            .item("brunost_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/brunost_cheese_wheel")))
+            .register();
+
+//布鲁诺斯特奶酪片
+public static final ItemEntry<Item> BRUNOST_CHEESE_SLICE = REGISTRATE
+            .item("brunost_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/brunost_cheese_slice")))
+            .register();
+
+//卡芒贝尔奶酪轮
+public static final ItemEntry<Item> CAMEMBERT_CHEESE_WHEEL = REGISTRATE
+            .item("camembert_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/camembert_cheese_wheel")))
+            .register();
+
+//卡芒贝尔奶酪片
+public static final ItemEntry<Item> CAMEMBERT_CHEESE_SLICE = REGISTRATE
+            .item("camembert_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/camembert_cheese_slice")))
+            .register();
+
+//拉克莱特奶酪轮
+public static final ItemEntry<Item> RACLETTE_CHEESE_WHEEL = REGISTRATE
+            .item("raclette_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/raclette_cheese_wheel")))
+            .register();
+
+//拉克莱特奶酪片
+public static final ItemEntry<Item> RACLETTE_CHEESE_SLICE = REGISTRATE
+            .item("raclette_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/raclette_cheese_slice")))
+            .register();
+
+//格鲁耶尔奶酪轮
+public static final ItemEntry<Item> GRUYERE_CHEESE_WHEEL = REGISTRATE
+            .item("gruyere_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/gruyere_cheese_wheel")))
+            .register();
+
+//格鲁耶尔奶酪片
+public static final ItemEntry<Item> GRUYERE_CHEESE_SLICE = REGISTRATE
+            .item("gruyere_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/gruyere_cheese_slice")))
+            .register();
+
+//帕尔米吉亚诺雷吉亚诺奶酪轮
+public static final ItemEntry<Item> PARMIGIANO_REGGIANO_CHEESE_WHEEL = REGISTRATE
+            .item("parmigiano_reggiano_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/parmigiano_reggiano_cheese_wheel")))
+            .register();
+
+//帕尔米吉亚诺雷吉亚诺奶酪片
+public static final ItemEntry<Item> PARMIGIANO_REGGIANO_CHEESE_SLICE = REGISTRATE
+            .item("parmigiano_reggiano_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/parmigiano_reggiano_cheese_slice")))
+            .register();
+
+//芬兰烤奶酪轮
+public static final ItemEntry<Item> LEIPAJUUSTO_CHEESE_WHEEL = REGISTRATE
+            .item("leipajuusto_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/leipajuusto_cheese_wheel")))
+            .register();
+
+//芬兰烤奶酪片
+public static final ItemEntry<Item> LEIPAJUUSTO_CHEESE_SLICE = REGISTRATE
+            .item("leipajuusto_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/leipajuusto_cheese_slice")))
+            .register();
+
+//烟熏斯卡莫扎奶酪轮
+public static final ItemEntry<Item> SMOKED_SCAMORZA_CHEESE_WHEEL = REGISTRATE
+            .item("smoked_scamorza_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/smoked_scamorza_cheese_wheel")))
+            .register();
+
+//烟熏斯卡莫扎奶酪片
+public static final ItemEntry<Item> SMOKED_SCAMORZA_CHEESE_SLICE = REGISTRATE
+            .item("smoked_scamorza_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/smoked_scamorza_cheese_slice")))
+            .register();
+
+//瓦什兰蒙多尔奶酪轮
+public static final ItemEntry<Item> VACHERIN_MONT_DOR_CHEESE_WHEEL = REGISTRATE
+            .item("vacherin_mont_dor_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/vacherin_mont_dor_cheese_wheel")))
+            .register();
+
+//瓦什兰蒙多尔奶酪片
+public static final ItemEntry<Item> VACHERIN_MONT_DOR_CHEESE_SLICE = REGISTRATE
+            .item("vacherin_mont_dor_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/vacherin_mont_dor_cheese_slice")))
+            .register();
+
+//卡布拉莱斯奶酪轮
+public static final ItemEntry<Item> CABRALES_CHEESE_WHEEL = REGISTRATE
+            .item("cabrales_cheese_wheel", Item::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/cabrales_cheese_wheel")))
+            .register();
+
+//卡布拉莱斯奶酪片
+public static final ItemEntry<Item> CABRALES_CHEESE_SLICE = REGISTRATE
+            .item("cabrales_cheese_slice", Item::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/cheese/cabrales_cheese_slice")))
             .register();
 
 public static final ItemEntry<Item> GRAHAM_CRACKER = REGISTRATE
@@ -5243,6 +5947,2476 @@ public static final ItemEntry<DrinkItem> QINGDAO_BEER = REGISTRATE
             .generated(ctx::get, provider
             .modLoc("item/food/gtfo/qingdao_beer")))
     .register();
+//健力士生啤
+public static final ItemEntry<BeerItem> GUINNESS_DRAUGHT = REGISTRATE
+            .item("guinness_draught", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/guinness_draught")))
+            .register();
+
+//墨菲爱尔兰世涛
+public static final ItemEntry<BeerItem> MURPHYS_IRISH_STOUT = REGISTRATE
+            .item("murphys_irish_stout", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/murphys_irish_stout")))
+            .register();
+
+//比米什爱尔兰世涛
+public static final ItemEntry<BeerItem> BEAMISH_IRISH_STOUT = REGISTRATE
+            .item("beamish_irish_stout", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/beamish_irish_stout")))
+            .register();
+
+//史密斯威克红艾尔
+public static final ItemEntry<BeerItem> SMITHWICKS_RED_ALE = REGISTRATE
+            .item("smithwicks_red_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/smithwicks_red_ale")))
+            .register();
+
+//弗劳赫石南花艾尔
+public static final ItemEntry<BeerItem> FRAOCH_HEATHER_ALE = REGISTRATE
+            .item("fraoch_heather_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/fraoch_heather_ale")))
+            .register();
+
+//西克斯顿老艾尔
+public static final ItemEntry<BeerItem> THEAKSTON_OLD_PECULIER = REGISTRATE
+            .item("theakston_old_peculier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/theakston_old_peculier")))
+            .register();
+
+//富勒伦敦之傲
+public static final ItemEntry<BeerItem> FULLERS_LONDON_PRIDE = REGISTRATE
+            .item("fullers_london_pride", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/fullers_london_pride")))
+            .register();
+
+//神圣恩赐牡蛎世涛
+public static final ItemEntry<BeerItem> HOLY_BOUNTY_OYSTER_STOUT = REGISTRATE
+            .item("holy_bounty_oyster_stout", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/holy_bounty_oyster_stout")))
+            .register();
+
+//莱比锡戈泽
+public static final ItemEntry<BeerItem> ORIGINAL_LEIPZIGER_GOSE = REGISTRATE
+            .item("original_leipziger_gose", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/original_leipziger_gose")))
+            .register();
+
+//乌里格阿尔特
+public static final ItemEntry<BeerItem> UERIGE_ALT = REGISTRATE
+            .item("uerige_alt", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/uerige_alt")))
+            .register();
+
+//施耐德阿文提努斯冰博克
+public static final ItemEntry<BeerItem> SCHNEIDER_AVENTINUS_EISBOCK = REGISTRATE
+            .item("schneider_aventinus_eisbock", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/schneider_aventinus_eisbock")))
+            .register();
+
+//莱凯姆热石啤酒
+public static final ItemEntry<BeerItem> LEIKEIM_STEINBIER = REGISTRATE
+            .item("leikeim_steinbier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/leikeim_steinbier")))
+            .register();
+
+//图赫纽伦堡红拉格
+public static final ItemEntry<BeerItem> TUCHER_NUERNBERGER_ROTBIER = REGISTRATE
+            .item("tucher_nuernberger_rotbier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/tucher_nuernberger_rotbier")))
+            .register();
+
+//上普法尔茨措伊格尔
+public static final ItemEntry<BeerItem> OBERPFAELZER_ZOIGL = REGISTRATE
+            .item("oberpfaelzer_zoigl", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/oberpfaelzer_zoigl")))
+            .register();
+
+//柏林金德尔覆盆子白啤
+public static final ItemEntry<BeerItem> BERLINER_KINDL_WEISSE_HIMBEERE = REGISTRATE
+            .item("berliner_kindl_weisse_himbeere", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/berliner_kindl_weisse_himbeere")))
+            .register();
+
+//哈克普朔尔啤酒节三月啤酒
+public static final ItemEntry<BeerItem> HACKER_PSCHORR_OKTOBERFEST_MAERZEN = REGISTRATE
+            .item("hacker_pschorr_oktoberfest_maerzen", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/hacker_pschorr_oktoberfest_maerzen")))
+            .register();
+
+//德国黑麦啤酒
+public static final ItemEntry<BeerItem> ROGGENBIER = REGISTRATE
+            .item("roggenbier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/roggenbier")))
+            .register();
+
+//茨维瑟尔蒸汽啤酒
+public static final ItemEntry<BeerItem> ZWIESELER_DAMPFBIER = REGISTRATE
+            .item("zwieseler_dampfbier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/zwieseler_dampfbier")))
+            .register();
+
+//汉诺威布罗伊汉白啤
+public static final ItemEntry<BeerItem> BROYHAN = REGISTRATE
+            .item("broyhan", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/broyhan")))
+            .register();
+
+//科特布斯啤酒
+public static final ItemEntry<BeerItem> KOTTBUSSER = REGISTRATE
+            .item("kottbusser", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/kottbusser")))
+            .register();
+
+//奥哈拉威士忌桶陈世涛
+public static final ItemEntry<BeerItem> OHARAS_BARREL_AGED_LEANN_FOLLAIN = REGISTRATE
+            .item("oharas_barrel_aged_leann_follain", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/oharas_barrel_aged_leann_follain")))
+            .register();
+
+//穆尔豪斯黑猫深色艾尔
+public static final ItemEntry<BeerItem> MOORHOUSES_BLACK_CAT_MILD = REGISTRATE
+            .item("moorhouses_black_cat_mild", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/moorhouses_black_cat_mild")))
+            .register();
+
+//李斯丰收大麦酒
+public static final ItemEntry<BeerItem> JW_LEES_HARVEST_ALE = REGISTRATE
+            .item("jw_lees_harvest_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/jw_lees_harvest_ale")))
+            .register();
+
+//紫麋鹿接骨木花艾尔
+public static final ItemEntry<BeerItem> PURPLE_MOOSE_CWRW_YSGAWEN = REGISTRATE
+            .item("purple_moose_cwrw_ysgawen", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/purple_moose_cwrw_ysgawen")))
+            .register();
+
+//明斯特1480草本啤酒
+public static final ItemEntry<BeerItem> STADTBIER_MUENSTER_1480 = REGISTRATE
+            .item("stadtbier_muenster_1480", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/stadtbier_muenster_1480")))
+            .register();
+
+//里登堡二粒小麦啤酒
+public static final ItemEntry<BeerItem> RIEDENBURGER_HISTORISCHES_EMMERBIER = REGISTRATE
+            .item("riedenburger_historisches_emmerbier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/riedenburger_historisches_emmerbier")))
+            .register();
+
+//利希滕海纳烟熏酸啤
+public static final ItemEntry<BeerItem> RITTERGUTS_LICHTENHAINER_WEISSE = REGISTRATE
+            .item("ritterguts_lichtenhainer_weisse", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/ritterguts_lichtenhainer_weisse")))
+            .register();
+
+//诺伊策勒马铃薯啤酒
+public static final ItemEntry<BeerItem> NEUZELLER_KARTOFFELBIER = REGISTRATE
+            .item("neuzeller_kartoffelbier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/neuzeller_kartoffelbier")))
+            .register();
+
+//吕根岛克赖德干型起泡啤酒
+public static final ItemEntry<BeerItem> INSEL_KREIDE = REGISTRATE
+            .item("insel_kreide", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/insel_kreide")))
+            .register();
+
+//多特蒙德亚当强啤
+public static final ItemEntry<BeerItem> DORTMUNDER_ADAM = REGISTRATE
+            .item("dortmunder_adam", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/dortmunder_adam")))
+            .register();
+
+//布伦瑞克穆默啤酒
+public static final ItemEntry<BeerItem> BRAUNSCHWEIGER_MUMME_BIER = REGISTRATE
+            .item("braunschweiger_mumme_bier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/braunschweiger_mumme_bier")))
+            .register();
+
+//班贝格南瓜啤酒
+public static final ItemEntry<BeerItem> KUERBIS_KING = REGISTRATE
+            .item("kuerbis_king", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/kuerbis_king")))
+            .register();
+
+//西比尔桦树糖浆啤酒
+public static final ItemEntry<BeerItem> YBNSTOKER_SIBIR = REGISTRATE
+            .item("ybnstoker_sibir", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/ybnstoker_sibir")))
+            .register();
+
+//奥丁蜂蜜啤酒
+public static final ItemEntry<BeerItem> ODIN_HONIGBIER = REGISTRATE
+            .item("odin_honigbier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/odin_honigbier")))
+            .register();
+
+//格鲁宾根面包啤酒
+public static final ItemEntry<BeerItem> GRUIBINGER_BROTBIER = REGISTRATE
+            .item("gruibinger_brotbier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/gruibinger_brotbier")))
+            .register();
+
+//里登堡小米啤酒
+public static final ItemEntry<BeerItem> RIEDENBURGER_HIRSE_BIER = REGISTRATE
+            .item("riedenburger_hirse_bier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/riedenburger_hirse_bier")))
+            .register();
+
+//弗吕科尔施
+public static final ItemEntry<BeerItem> FRUEH_KOELSCH = REGISTRATE
+            .item("frueh_koelsch", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/frueh_koelsch")))
+            .register();
+
+//艾英格巴伐利亚深色拉格
+public static final ItemEntry<BeerItem> AYINGER_ALTBAIRISCH_DUNKEL = REGISTRATE
+            .item("ayinger_altbairisch_dunkel", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/ayinger_altbairisch_dunkel")))
+            .register();
+
+//保拉纳天然柠檬拉德勒
+public static final ItemEntry<BeerItem> PAULANER_NATUR_RADLER = REGISTRATE
+            .item("paulaner_natur_radler", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/paulaner_natur_radler")))
+            .register();
+
+//康帝隆格兹
+public static final ItemEntry<BeerItem> CANTILLON_GUEUZE = REGISTRATE
+            .item("cantillon_gueuze", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/cantillon_gueuze")))
+            .register();
+
+//罗登巴赫特酿
+public static final ItemEntry<BeerItem> RODENBACH_GRAND_CRU = REGISTRATE
+            .item("rodenbach_grand_cru", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/rodenbach_grand_cru")))
+            .register();
+
+//杜邦赛松
+public static final ItemEntry<BeerItem> SAISON_DUPONT = REGISTRATE
+            .item("saison_dupont", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/saison_dupont")))
+            .register();
+
+//韦斯特马勒三料
+public static final ItemEntry<BeerItem> WESTMALLE_TRIPEL = REGISTRATE
+            .item("westmalle_tripel", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/westmalle_tripel")))
+            .register();
+
+//圣伯纳德院长12
+public static final ItemEntry<BeerItem> ST_BERNARDUS_ABT_12 = REGISTRATE
+            .item("st_bernardus_abt_12", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/st_bernardus_abt_12")))
+            .register();
+
+//康帝隆酸樱桃兰比克
+public static final ItemEntry<BeerItem> CANTILLON_KRIEK = REGISTRATE
+            .item("cantillon_kriek", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/cantillon_kriek")))
+            .register();
+
+//奥瓦尔修道院啤酒
+public static final ItemEntry<BeerItem> ORVAL = REGISTRATE
+            .item("orval", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/orval")))
+            .register();
+
+//督威金色强艾尔
+public static final ItemEntry<BeerItem> DUVEL = REGISTRATE
+            .item("duvel", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/duvel")))
+            .register();
+
+//福佳白啤
+public static final ItemEntry<BeerItem> HOEGAARDEN_ORIGINAL = REGISTRATE
+            .item("hoegaarden_original", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/hoegaarden_original")))
+            .register();
+
+//利夫曼老棕艾尔
+public static final ItemEntry<BeerItem> LIEFMANS_OUD_BRUIN = REGISTRATE
+            .item("liefmans_oud_bruin", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/liefmans_oud_bruin")))
+            .register();
+
+//韦斯特马勒双料
+public static final ItemEntry<BeerItem> WESTMALLE_DUBBEL = REGISTRATE
+            .item("westmalle_dubbel", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/westmalle_dubbel")))
+            .register();
+
+//智美金帽
+public static final ItemEntry<BeerItem> CHIMAY_DOREE = REGISTRATE
+            .item("chimay_doree", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/chimay_doree")))
+            .register();
+
+//林德曼法罗
+public static final ItemEntry<BeerItem> LINDEMANS_FARO = REGISTRATE
+            .item("lindemans_faro", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/lindemans_faro")))
+            .register();
+
+//德科宁克波列克
+public static final ItemEntry<BeerItem> DE_KONINCK_BOLLEKE = REGISTRATE
+            .item("de_koninck_bolleke", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/de_koninck_bolleke")))
+            .register();
+
+//德兰克双叉苦啤
+public static final ItemEntry<BeerItem> DE_RANKE_XX_BITTER = REGISTRATE
+            .item("de_ranke_xx_bitter", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/de_ranke_xx_bitter")))
+            .register();
+
+//根特格鲁特琥珀啤酒
+public static final ItemEntry<BeerItem> GENTSE_GRUUT_AMBER = REGISTRATE
+            .item("gentse_gruut_amber", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/gentse_gruut_amber")))
+            .register();
+
+//金卡洛斯圣诞啤酒
+public static final ItemEntry<BeerItem> GOUDEN_CAROLUS_CHRISTMAS = REGISTRATE
+            .item("gouden_carolus_christmas", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/gouden_carolus_christmas")))
+            .register();
+
+//赫尔克里世涛
+public static final ItemEntry<BeerItem> HERCULE_STOUT = REGISTRATE
+            .item("hercule_stout", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/hercule_stout")))
+            .register();
+
+//保罗夸克琥珀啤酒
+public static final ItemEntry<BeerItem> PAUWEL_KWAK = REGISTRATE
+            .item("pauwel_kwak", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/pauwel_kwak")))
+            .register();
+
+//城堡红樱桃啤酒
+public static final ItemEntry<BeerItem> KASTEEL_ROUGE = REGISTRATE
+            .item("kasteel_rouge", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/kasteel_rouge")))
+            .register();
+
+//安特卫普塞夫啤酒
+public static final ItemEntry<BeerItem> SEEFBIER = REGISTRATE
+            .item("seefbier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/seefbier")))
+            .register();
+
+//康帝隆布鲁塞拉原酒兰比克
+public static final ItemEntry<BeerItem> CANTILLON_GRAND_CRU_BRUOCSELLA = REGISTRATE
+            .item("cantillon_grand_cru_bruocsella", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/cantillon_grand_cru_bruocsella")))
+            .register();
+
+//康帝隆圣朗维努斯葡萄兰比克
+public static final ItemEntry<BeerItem> CANTILLON_SAINT_LAMVINUS = REGISTRATE
+            .item("cantillon_saint_lamvinus", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/cantillon_saint_lamvinus")))
+            .register();
+
+//修弗比利时IPA
+public static final ItemEntry<BeerItem> CHOUFFE_IPA = REGISTRATE
+            .item("chouffe_ipa", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/chouffe_ipa")))
+            .register();
+
+//西利苏格兰式艾尔
+public static final ItemEntry<BeerItem> SILLY_SCOTCH = REGISTRATE
+            .item("silly_scotch", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/silly_scotch")))
+            .register();
+
+//维卡里斯三料格兹混酿
+public static final ItemEntry<BeerItem> VICARIS_TRIPEL_GUEUZE = REGISTRATE
+            .item("vicaris_tripel_gueuze", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/vicaris_tripel_gueuze")))
+            .register();
+
+//让兰琥珀陈酿啤酒
+public static final ItemEntry<BeerItem> JENLAIN_AMBREE = REGISTRATE
+            .item("jenlain_ambree", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/jenlain_ambree")))
+            .register();
+
+//皮耶特拉科西嘉栗子啤酒
+public static final ItemEntry<BeerItem> PIETRA_CHESTNUT_BEER = REGISTRATE
+            .item("pietra_chestnut_beer", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/pietra_chestnut_beer")))
+            .register();
+
+//朗斯洛布列塔尼荞麦棕啤
+public static final ItemEntry<BeerItem> LANCELOT_TELENN_DU = REGISTRATE
+            .item("lancelot_telenn_du", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/lancelot_telenn_du")))
+            .register();
+
+//梅泰奥尔春季啤酒
+public static final ItemEntry<BeerItem> METEOR_DE_PRINTEMPS = REGISTRATE
+            .item("meteor_de_printemps", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/meteor_de_printemps")))
+            .register();
+
+//勃朗峰紫罗兰啤酒
+public static final ItemEntry<BeerItem> MONT_BLANC_LA_VIOLETTE = REGISTRATE
+            .item("mont_blanc_la_violette", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/mont_blanc_la_violette")))
+            .register();
+
+//鲍勃埃斯佩莱特辣椒白啤
+public static final ItemEntry<BeerItem> BOBS_BEER_PIMENT = REGISTRATE
+            .item("bobs_beer_piment", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/bobs_beer_piment")))
+            .register();
+
+//加里格卡尔瓦多斯桶陈酸啤
+public static final ItemEntry<BeerItem> GARRIGUES_BARRIQUE_CALVADOS = REGISTRATE
+            .item("garrigues_barrique_calvados", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/garrigues_barrique_calvados")))
+            .register();
+
+//科隆巴科西嘉草本白啤
+public static final ItemEntry<BeerItem> COLOMBA = REGISTRATE
+            .item("colomba", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/colomba")))
+            .register();
+
+//留尼汪波旁渡渡鸟啤酒
+public static final ItemEntry<BeerItem> BIERE_BOURBON_DODO = REGISTRATE
+            .item("biere_bourbon_dodo", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/biere_bourbon_dodo")))
+            .register();
+
+//沃尔卡贝斯龙胆根琥珀艾尔
+public static final ItemEntry<BeerItem> VOLCABESSE_GENTIANE_AMBER_ALE = REGISTRATE
+            .item("volcabesse_gentiane_amber_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/volcabesse_gentiane_amber_ale")))
+            .register();
+
+//奥塔克林格维也纳特酿
+public static final ItemEntry<BeerItem> OTTAKRINGER_WIENER_SPEZIAL = REGISTRATE
+            .item("ottakringer_wiener_spezial", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/ottakringer_wiener_spezial")))
+            .register();
+
+//奥塔克林格红色窖藏啤酒
+public static final ItemEntry<BeerItem> OTTAKRINGER_ROTES_ZWICKL = REGISTRATE
+            .item("ottakringer_rotes_zwickl", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/ottakringer_rotes_zwickl")))
+            .register();
+
+//埃根贝格圣尼古拉斯经典强啤
+public static final ItemEntry<BeerItem> SCHLOSS_EGGENBERG_SAMICHLAUS_CLASSIC = REGISTRATE
+            .item("schloss_eggenberg_samichlaus_classic", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/schloss_eggenberg_samichlaus_classic")))
+            .register();
+
+//埃根贝格原始博克23°
+public static final ItemEntry<BeerItem> SCHLOSS_EGGENBERG_URBOCK_23 = REGISTRATE
+            .item("schloss_eggenberg_urbock_23", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/schloss_eggenberg_urbock_23")))
+            .register();
+
+//维尔德舒特陶罐陈酿
+public static final ItemEntry<BeerItem> WILDSHUT_BIO_ANTIQUE = REGISTRATE
+            .item("wildshut_bio_antique", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/wildshut_bio_antique")))
+            .register();
+
+//施蒂格尔金啤
+public static final ItemEntry<BeerItem> STIEGL_GOLDBRAEU = REGISTRATE
+            .item("stiegl_goldbraeu", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/stiegl_goldbraeu")))
+            .register();
+
+//施蒂格尔帕拉塞尔苏斯有机窖藏啤酒
+public static final ItemEntry<BeerItem> STIEGL_PARACELSUS_BIO_ZWICKL = REGISTRATE
+            .item("stiegl_paracelsus_bio_zwickl", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/stiegl_paracelsus_bio_zwickl")))
+            .register();
+
+//特鲁默皮尔森
+public static final ItemEntry<BeerItem> TRUMER_PILS = REGISTRATE
+            .item("trumer_pils", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/trumer_pils")))
+            .register();
+
+//施雷姆泽有机黑麦啤酒
+public static final ItemEntry<BeerItem> SCHREMSER_ROGGEN_BIO_BIER = REGISTRATE
+            .item("schremser_roggen_bio_bier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/schremser_roggen_bio_bier")))
+            .register();
+
+//格瑟修道院深色窖藏啤酒
+public static final ItemEntry<BeerItem> GOESSER_STIFTS_ZWICKL_DUNKEL = REGISTRATE
+            .item("goesser_stifts_zwickl_dunkel", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/goesser_stifts_zwickl_dunkel")))
+            .register();
+
+//德雷尔深色博克
+public static final ItemEntry<BeerItem> DREHER_BAK = REGISTRATE
+            .item("dreher_bak", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/dreher_bak")))
+            .register();
+
+//德雷尔冷投酒花拉格
+public static final ItemEntry<BeerItem> DREHER_HIDEGKOMLOS = REGISTRATE
+            .item("dreher_hidegkomlos", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/dreher_hidegkomlos")))
+            .register();
+
+//圣安德拉什古金啤酒
+public static final ItemEntry<BeerItem> SZENT_ANDRAS_OARANY = REGISTRATE
+            .item("szent_andras_oarany", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/szent_andras_oarany")))
+            .register();
+
+//圣安德拉什日光小麦啤酒
+public static final ItemEntry<BeerItem> SZENT_ANDRAS_NAPKINCS = REGISTRATE
+            .item("szent_andras_napkincs", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/szent_andras_napkincs")))
+            .register();
+
+//圣安德拉什梨味白啤
+public static final ItemEntry<BeerItem> SZENT_ANDRAS_KORTES_BUZA = REGISTRATE
+            .item("szent_andras_kortes_buza", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/szent_andras_kortes_buza")))
+            .register();
+
+//圣安德拉什苹果卷艾尔
+public static final ItemEntry<BeerItem> SZENT_ANDRAS_ALMAS_RETES = REGISTRATE
+            .item("szent_andras_almas_retes", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/szent_andras_almas_retes")))
+            .register();
+
+//圣安德拉什晚星26
+public static final ItemEntry<BeerItem> SZENT_ANDRAS_ESTHAJNAL_26 = REGISTRATE
+            .item("szent_andras_esthajnal_26", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/szent_andras_esthajnal_26")))
+            .register();
+
+//圣安德拉什君主派
+public static final ItemEntry<BeerItem> SZENT_ANDRAS_MONARCHISTA = REGISTRATE
+            .item("szent_andras_monarchista", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/szent_andras_monarchista")))
+            .register();
+
+//莫尼奥飞兔
+public static final ItemEntry<BeerItem> MONYO_FLYING_RABBIT = REGISTRATE
+            .item("monyo_flying_rabbit", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/monyo_flying_rabbit")))
+            .register();
+
+//莫尼奥隐形比基尼
+public static final ItemEntry<BeerItem> MONYO_INVISIBLE_BIKINI = REGISTRATE
+            .item("monyo_invisible_bikini", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/monyo_invisible_bikini")))
+            .register();
+
+//金雉73
+public static final ItemEntry<BeerItem> ZLATY_BAZANT_73 = REGISTRATE
+            .item("zlaty_bazant_73", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/zlaty_bazant_73")))
+            .register();
+
+//乌尔皮纳深色11°
+public static final ItemEntry<BeerItem> URPINER_DARK_11 = REGISTRATE
+            .item("urpiner_dark_11", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/urpiner_dark_11")))
+            .register();
+
+//乌尔皮纳干投IPL 13°
+public static final ItemEntry<BeerItem> URPINER_IPL_13_DRY_HOPPED = REGISTRATE
+            .item("urpiner_ipl_13_dry_hopped", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/urpiner_ipl_13_dry_hopped")))
+            .register();
+
+//乌尔皮纳特酿16°
+public static final ItemEntry<BeerItem> URPINER_EXCLUSIVE_16 = REGISTRATE
+            .item("urpiner_exclusive_16", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/urpiner_exclusive_16")))
+            .register();
+
+//ERB小麦啤酒
+public static final ItemEntry<BeerItem> ERB_WEIZEN = REGISTRATE
+            .item("erb_weizen", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/erb_weizen")))
+            .register();
+
+//ERB齐本
+public static final ItemEntry<BeerItem> ERB_ZIBEN = REGISTRATE
+            .item("erb_ziben", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/erb_ziben")))
+            .register();
+
+//ERB布拉克萨托里斯
+public static final ItemEntry<BeerItem> ERB_BRAXATORIS = REGISTRATE
+            .item("erb_braxatoris", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/erb_braxatoris")))
+            .register();
+
+//卡尔特内克织锦深色拉格
+public static final ItemEntry<BeerItem> KALTENECKER_BROKAT = REGISTRATE
+            .item("kaltenecker_brokat", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/kaltenecker_brokat")))
+            .register();
+
+//斯图帕瓦尔黑色IPA
+public static final ItemEntry<BeerItem> STUPAVAR_BLACK_IPA = REGISTRATE
+            .item("stupavar_black_ipa", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/stupavar_black_ipa")))
+            .register();
+
+//斯图帕瓦尔皮沃维察
+public static final ItemEntry<BeerItem> STUPAVAR_PIVOVICA = REGISTRATE
+            .item("stupavar_pivovica", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/stupavar_pivovica")))
+            .register();
+
+//皮尔森之源
+public static final ItemEntry<BeerItem> PILSNER_URQUELL = REGISTRATE
+            .item("pilsner_urquell", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/pilsner_urquell")))
+            .register();
+
+//布杰约维采布德瓦原酿
+public static final ItemEntry<BeerItem> BUDVAR_ORIGINAL = REGISTRATE
+            .item("budvar_original", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/budvar_original")))
+            .register();
+
+//科泽尔深浅混合拉格
+public static final ItemEntry<BeerItem> KOZEL_MIX = REGISTRATE
+            .item("kozel_mix", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/kozel_mix")))
+            .register();
+
+//弗莱库酒馆深色拉格
+public static final ItemEntry<BeerItem> U_FLEKU_FLEKOVSKY_TMAVY_LEZAK = REGISTRATE
+            .item("u_fleku_flekovsky_tmavy_lezak", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/u_fleku_flekovsky_tmavy_lezak")))
+            .register();
+
+//伯纳德波希米亚艾尔
+public static final ItemEntry<BeerItem> BERNARD_BOHEMIAN_ALE = REGISTRATE
+            .item("bernard_bohemian_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/bernard_bohemian_ale")))
+            .register();
+
+//普里马托小麦啤酒
+public static final ItemEntry<BeerItem> PRIMATOR_WEIZEN = REGISTRATE
+            .item("primator_weizen", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/primator_weizen")))
+            .register();
+
+//普里马托24双倍强啤
+public static final ItemEntry<BeerItem> PRIMATOR_24_DOUBLE = REGISTRATE
+            .item("primator_24_double", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/primator_24_double")))
+            .register();
+
+//马图什卡猛禽IPA
+public static final ItemEntry<BeerItem> MATUSKA_RAPTOR = REGISTRATE
+            .item("matuska_raptor", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/matuska_raptor")))
+            .register();
+
+//斯维亚尼亲王13°
+public static final ItemEntry<BeerItem> SVIJANSKY_KNIZE_13 = REGISTRATE
+            .item("svijansky_knize_13", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/svijansky_knize_13")))
+            .register();
+
+//齐霍韦茨幸福花蜜17
+public static final ItemEntry<BeerItem> ZICHOVEC_NECTAR_OF_HAPPINESS_17 = REGISTRATE
+            .item("zichovec_nectar_of_happiness_17", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/zichovec_nectar_of_happiness_17")))
+            .register();
+
+//格罗济斯克烟熏小麦啤酒
+public static final ItemEntry<BeerItem> PIWO_GRODZISKIE = REGISTRATE
+            .item("piwo_grodziskie", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/piwo_grodziskie")))
+            .register();
+
+//日维茨波罗的海波特
+public static final ItemEntry<BeerItem> ZYWIEC_PORTER = REGISTRATE
+            .item("zywiec_porter", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/zywiec_porter")))
+            .register();
+
+//格但斯克乔佩浓啤
+public static final ItemEntry<BeerItem> PG4_JOPENBIER = REGISTRATE
+            .item("pg4_jopenbier", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/pg4_jopenbier")))
+            .register();
+
+//弗罗茨瓦夫舍普斯
+public static final ItemEntry<BeerItem> WRCLW_SCHOPS = REGISTRATE
+            .item("wrclw_schops", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/wrclw_schops")))
+            .register();
+
+//科尔莫兰干李子帝国波特
+public static final ItemEntry<BeerItem> KORMORAN_IMPERIUM_PRUNUM = REGISTRATE
+            .item("kormoran_imperium_prunum", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/kormoran_imperium_prunum")))
+            .register();
+
+//安贝尔科兹拉克博克
+public static final ItemEntry<BeerItem> AMBER_KOZLAK = REGISTRATE
+            .item("amber_kozlak", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/amber_kozlak")))
+            .register();
+
+//品塔酒花突击
+public static final ItemEntry<BeerItem> PINTA_ATAK_CHMIELU = REGISTRATE
+            .item("pinta_atak_chmielu", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/pinta_atak_chmielu")))
+            .register();
+
+//品塔约塔醋栗酸艾尔
+public static final ItemEntry<BeerItem> PINTA_KWAS_JOTA = REGISTRATE
+            .item("pinta_kwas_jota", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/pinta_kwas_jota")))
+            .register();
+
+//品塔奥托马塔大米IPA
+public static final ItemEntry<BeerItem> PINTA_OTO_MATA_IPA = REGISTRATE
+            .item("pinta_oto_mata_ipa", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/pinta_oto_mata_ipa")))
+            .register();
+
+//科尔莫兰蒜味斯佩尔特小麦啤酒
+public static final ItemEntry<BeerItem> KORMORAN_ORKISZOWE_Z_CZOSNKIEM = REGISTRATE
+            .item("kormoran_orkiszowe_z_czosnkiem", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/kormoran_orkiszowe_z_czosnkiem")))
+            .register();
+
+//博尔戈平衡者葡萄艾尔
+public static final ItemEntry<BeerItem> BIRRA_DEL_BORGO_EQUILIBRISTA = REGISTRATE
+            .item("birra_del_borgo_equilibrista", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/birra_del_borgo_equilibrista")))
+            .register();
+
+//提波意式皮尔森
+public static final ItemEntry<BeerItem> BIRRIFICIO_ITALIANO_TIPOPILS = REGISTRATE
+            .item("birrificio_italiano_tipopils", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/birrificio_italiano_tipopils")))
+            .register();
+
+//巴拉丁诺拉香料啤酒
+public static final ItemEntry<BeerItem> BALADIN_NORA = REGISTRATE
+            .item("baladin_nora", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/baladin_nora")))
+            .register();
+
+//巴拉丁艾萨克白啤
+public static final ItemEntry<BeerItem> BALADIN_ISAAC = REGISTRATE
+            .item("baladin_isaac", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/baladin_isaac")))
+            .register();
+
+//巴拉丁夏尤陈年大麦酒
+public static final ItemEntry<BeerItem> BALADIN_XYAUYU = REGISTRATE
+            .item("baladin_xyauyu", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/baladin_xyauyu")))
+            .register();
+
+//博尔戈公爵夫人
+public static final ItemEntry<BeerItem> BIRRA_DEL_BORGO_DUCHESSA = REGISTRATE
+            .item("birra_del_borgo_duchessa", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/birra_del_borgo_duchessa")))
+            .register();
+
+//威尔第辣椒帝国世涛
+public static final ItemEntry<BeerItem> VERDI_IMPERIAL_STOUT = REGISTRATE
+            .item("verdi_imperial_stout", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/verdi_imperial_stout")))
+            .register();
+
+//公国酒厂红月
+public static final ItemEntry<BeerItem> BIRRIFICIO_DEL_DUCATO_LA_LUNA_ROSSA = REGISTRATE
+            .item("birrificio_del_ducato_la_luna_rossa", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/birrificio_del_ducato_la_luna_rossa")))
+            .register();
+
+//博尔戈皇家特酿IPA
+public static final ItemEntry<BeerItem> BIRRA_DEL_BORGO_REALE_EXTRA = REGISTRATE
+            .item("birra_del_borgo_reale_extra", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/birra_del_borgo_reale_extra")))
+            .register();
+
+//梅纳布雷亚150纪念金啤
+public static final ItemEntry<BeerItem> MENABREA_150_BIONDA = REGISTRATE
+            .item("menabrea_150_bionda", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/menabrea_150_bionda")))
+            .register();
+
+//达姆伊内迪特香料啤酒
+public static final ItemEntry<BeerItem> INEDIT_DAMM = REGISTRATE
+            .item("inedit_damm", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/inedit_damm")))
+            .register();
+
+//加利西亚星1906特藏
+public static final ItemEntry<BeerItem> ESTRELLA_GALICIA_1906_RESERVA_ESPECIAL = REGISTRATE
+            .item("estrella_galicia_1906_reserva_especial", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/estrella_galicia_1906_reserva_especial")))
+            .register();
+
+//沃尔达姆双倍麦芽
+public static final ItemEntry<BeerItem> VOLL_DAMM_DOBLE_MALTA = REGISTRATE
+            .item("voll_damm_doble_malta", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/voll_damm_doble_malta")))
+            .register();
+
+//玛尔克里达洛神花红啤
+public static final ItemEntry<BeerItem> MALQUERIDA = REGISTRATE
+            .item("malquerida", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/malquerida")))
+            .register();
+
+//阿尔罕布拉1925特藏
+public static final ItemEntry<BeerItem> ALHAMBRA_RESERVA_1925 = REGISTRATE
+            .item("alhambra_reserva_1925", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/alhambra_reserva_1925")))
+            .register();
+
+//阿尔罕布拉阿蒙蒂亚多桶陈啤酒
+public static final ItemEntry<BeerItem> ALHAMBRA_NUMERADA_AMONTILLADO = REGISTRATE
+            .item("alhambra_numerada_amontillado", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/alhambra_numerada_amontillado")))
+            .register();
+
+//拉萨格拉博希奥大麦酒
+public static final ItemEntry<BeerItem> LA_SAGRA_BOHIO = REGISTRATE
+            .item("la_sagra_bohio", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/la_sagra_bohio")))
+            .register();
+
+//道格尔942淡色艾尔
+public static final ItemEntry<BeerItem> DOUGALLS_942 = REGISTRATE
+            .item("dougalls_942", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/dougalls_942")))
+            .register();
+
+//巴斯克兰势不可挡
+public static final ItemEntry<BeerItem> BASQUELAND_IMPARABLE = REGISTRATE
+            .item("basqueland_imparable", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/basqueland_imparable")))
+            .register();
+
+//加利西亚星1906黑啤
+public static final ItemEntry<BeerItem> ESTRELLA_GALICIA_1906_BLACK_COUPAGE = REGISTRATE
+            .item("estrella_galicia_1906_black_coupage", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/estrella_galicia_1906_black_coupage")))
+            .register();
+
+//拉明萨赫蒂
+public static final ItemEntry<BeerItem> LAMMIN_SAHTI = REGISTRATE
+            .item("lammin_sahti", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/lammin_sahti")))
+            .register();
+
+//酷头咸甘草覆盆子酸啤
+public static final ItemEntry<BeerItem> COOLHEAD_SALTED_LICORICE_RASPBERRY_SOUR = REGISTRATE
+            .item("coolhead_salted_licorice_raspberry_sour", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/coolhead_salted_licorice_raspberry_sour")))
+            .register();
+
+//奥尔维芬兰黑麦拉格
+public static final ItemEntry<BeerItem> OLVI_SUOMALAINEN_OLUT = REGISTRATE
+            .item("olvi_suomalainen_olut", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/olvi_suomalainen_olut")))
+            .register();
+
+//科夫波特
+public static final ItemEntry<BeerItem> KOFF_PORTER = REGISTRATE
+            .item("koff_porter", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/koff_porter")))
+            .register();
+
+//马尔姆高德二粒小麦IPA
+public static final ItemEntry<BeerItem> MALMGARD_EMMER_IPA = REGISTRATE
+            .item("malmgard_emmer_ipa", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/malmgard_emmer_ipa")))
+            .register();
+
+//泰伦佩里懒雅科深色拉格
+public static final ItemEntry<BeerItem> TEERENPELI_LAISKAJAAKKO = REGISTRATE
+            .item("teerenpeli_laiskajaakko", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/teerenpeli_laiskajaakko")))
+            .register();
+
+//比格兰沃斯农家啤酒
+public static final ItemEntry<BeerItem> BYGLAND_VOSS = REGISTRATE
+            .item("bygland_voss", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/bygland_voss")))
+            .register();
+
+//斯托尔特斯彻达尔烟熏农家啤酒
+public static final ItemEntry<BeerItem> STOLT_STJORDALSOL = REGISTRATE
+            .item("stolt_stjordalsol", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/stolt_stjordalsol")))
+            .register();
+
+//艾克提德克里普托金色酸啤
+public static final ItemEntry<BeerItem> EIK_TID_KRYPTO = REGISTRATE
+            .item("eik_tid_krypto", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/eik_tid_krypto")))
+            .register();
+
+//金恩割草季农庄艾尔
+public static final ItemEntry<BeerItem> KINN_SLATTEOL = REGISTRATE
+            .item("kinn_slatteol", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/kinn_slatteol")))
+            .register();
+
+//讷格内岛黑暗地平线9威士忌桶版
+public static final ItemEntry<BeerItem> NOGNE_O_DARK_HORIZON_9_WHISKEY_EDITION = REGISTRATE
+            .item("nogne_o_dark_horizon_9_whiskey_edition", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/nogne_o_dark_horizon_9_whiskey_edition")))
+            .register();
+
+//埃吉尔哈瓦那辣椒淡啤
+public static final ItemEntry<BeerItem> AEGIR_HABANERO_HELLES = REGISTRATE
+            .item("aegir_habanero_helles", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/aegir_habanero_helles")))
+            .register();
+
+//哥特兰杜松烟熏农家啤酒
+public static final ItemEntry<BeerItem> GOTLANDSDRICKA = REGISTRATE
+            .item("gotlandsdricka", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/gotlandsdricka")))
+            .register();
+
+//欧姆尼波洛诺亚碧根果泥蛋糕世涛
+public static final ItemEntry<BeerItem> OMNIPOLLO_NOA_PECAN_MUD_CAKE = REGISTRATE
+            .item("omnipollo_noa_pecan_mud_cake", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/omnipollo_noa_pecan_mud_cake")))
+            .register();
+
+//杜格斯热带雷鸣
+public static final ItemEntry<BeerItem> DUGGES_TROPIC_THUNDER = REGISTRATE
+            .item("dugges_tropic_thunder", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/dugges_tropic_thunder")))
+            .register();
+
+//纳尔克卡根帝国波特
+public static final ItemEntry<BeerItem> NARKE_KAGGEN_STORMAKTSPORTER = REGISTRATE
+            .item("narke_kaggen_stormaktsporter", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/narke_kaggen_stormaktsporter")))
+            .register();
+
+//尼尔斯奥斯卡拉格
+public static final ItemEntry<BeerItem> NILS_OSCAR_GOD_LAGER = REGISTRATE
+            .item("nils_oscar_god_lager", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/nils_oscar_god_lager")))
+            .register();
+
+//维斯比修道院艾尔
+public static final ItemEntry<BeerItem> WISBY_KLOSTER = REGISTRATE
+            .item("wisby_kloster", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/wisby_kloster")))
+            .register();
+
+//赫斯莱夫干草啤酒
+public static final ItemEntry<BeerItem> HERSLEV_MARK_HO = REGISTRATE
+            .item("herslev_mark_ho", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/herslev_mark_ho")))
+            .register();
+
+//图堡圣诞啤酒
+public static final ItemEntry<BeerItem> TUBORG_JULEBRYG = REGISTRATE
+            .item("tuborg_julebryg", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/tuborg_julebryg")))
+            .register();
+
+//嘉士伯1883
+public static final ItemEntry<BeerItem> CARLSBERG_1883 = REGISTRATE
+            .item("carlsberg_1883", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/carlsberg_1883")))
+            .register();
+
+//米凯勒啤酒极客早餐
+public static final ItemEntry<BeerItem> MIKKELLER_BEER_GEEK_BREAKFAST = REGISTRATE
+            .item("mikkeller_beer_geek_breakfast", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/mikkeller_beer_geek_breakfast")))
+            .register();
+
+//图厄好莱坞戈泽
+public static final ItemEntry<BeerItem> TO_OL_GOSE_TO_HOLLYWOOD = REGISTRATE
+            .item("to_ol_gose_to_hollywood", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/to_ol_gose_to_hollywood")))
+            .register();
+
+//图厄45日有机皮尔森
+public static final ItemEntry<BeerItem> TO_OL_45_DAYS_ORGANIC_PILSNER = REGISTRATE
+            .item("to_ol_45_days_organic_pilsner", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/to_ol_45_days_organic_pilsner")))
+            .register();
+
+//博格斯诺里10号
+public static final ItemEntry<BeerItem> BORG_SNORRI_10 = REGISTRATE
+            .item("borg_snorri_10", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/borg_snorri_10")))
+            .register();
+
+//艾因斯托克冰岛强艾尔
+public static final ItemEntry<BeerItem> EINSTOK_ICELANDIC_WEE_HEAVY = REGISTRATE
+            .item("einstok_icelandic_wee_heavy", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/einstok_icelandic_wee_heavy")))
+            .register();
+
+//艾因斯托克北极莓果艾尔
+public static final ItemEntry<BeerItem> EINSTOK_ARCTIC_BERRY_ALE = REGISTRATE
+            .item("einstok_arctic_berry_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/einstok_arctic_berry_ale")))
+            .register();
+
+//博格加伦19号
+public static final ItemEntry<BeerItem> BORG_GARUN_19 = REGISTRATE
+            .item("borg_garun_19", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/borg_garun_19")))
+            .register();
+
+//博格乌尔弗3号
+public static final ItemEntry<BeerItem> BORG_ULFUR_3 = REGISTRATE
+            .item("borg_ulfur_3", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/borg_ulfur_3")))
+            .register();
+
+//艾因斯托克冰岛白啤
+public static final ItemEntry<BeerItem> EINSTOK_ICELANDIC_WHITE_ALE = REGISTRATE
+            .item("einstok_icelandic_white_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/einstok_icelandic_white_ale")))
+            .register();
+
+//沃尔坎黑啤
+public static final ItemEntry<BeerItem> VOLKAN_BLACK = REGISTRATE
+            .item("volkan_black", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/volkan_black")))
+            .register();
+
+//红驴琥珀艾尔
+public static final ItemEntry<BeerItem> RED_DONKEY = REGISTRATE
+            .item("red_donkey", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/red_donkey")))
+            .register();
+
+//索洛乡村赛松
+public static final ItemEntry<BeerItem> SOLO_HORIATIKI = REGISTRATE
+            .item("solo_horiatiki", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/solo_horiatiki")))
+            .register();
+
+//尼索斯七级风
+public static final ItemEntry<BeerItem> NISSOS_7_BEAUFORT = REGISTRATE
+            .item("nissos_7_beaufort", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/nissos_7_beaufort")))
+            .register();
+
+//希俄斯烟熏强健波特
+public static final ItemEntry<BeerItem> CHIOS_SMOKED_ROBUST_PORTER = REGISTRATE
+            .item("chios_smoked_robust_porter", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/chios_smoked_robust_porter")))
+            .register();
+
+//火炬蜂蜜辛香艾尔
+public static final ItemEntry<BeerItem> TORCH_HONEY_PEPPER_ALE = REGISTRATE
+            .item("torch_honey_pepper_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/torch_honey_pepper_ale")))
+            .register();
+
+//火炬东京禅拉格
+public static final ItemEntry<BeerItem> TORCH_TOKYO_ZEN_LAGER = REGISTRATE
+            .item("torch_tokyo_zen_lager", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/torch_tokyo_zen_lager")))
+            .register();
+
+//黑羊微酸小麦啤酒
+public static final ItemEntry<BeerItem> GARA_GUZU_MAYHOS = REGISTRATE
+            .item("gara_guzu_mayhos", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/gara_guzu_mayhos")))
+            .register();
+
+//艾菲斯黑麦 IPA
+public static final ItemEntry<BeerItem> EFES_HAUS_RYE_IPA = REGISTRATE
+            .item("efes_haus_rye_ipa", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/efes_haus_rye_ipa")))
+            .register();
+
+//博蒙蒂未过滤拉格
+public static final ItemEntry<BeerItem> BOMONTI_FILTRESIZ = REGISTRATE
+            .item("bomonti_filtresiz", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/bomonti_filtresiz")))
+            .register();
+
+//塞浦路斯青铜时代艾尔
+public static final ItemEntry<BeerItem> CYPRUS_BRONZE_AGE_ALE = REGISTRATE
+            .item("cyprus_bronze_age_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/cyprus_bronze_age_ale")))
+            .register();
+
+//塞浦路斯宝石红葡萄艾尔
+public static final ItemEntry<BeerItem> CYPRUS_GRAPE_ALE_RUBY = REGISTRATE
+            .item("cyprus_grape_ale_ruby", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/cyprus_grape_ale_ruby")))
+            .register();
+
+//凯奥拉格
+public static final ItemEntry<BeerItem> KEO_BEER = REGISTRATE
+            .item("keo_beer", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/keo_beer")))
+            .register();
+
+//越线噪音 IPA
+public static final ItemEntry<BeerItem> CROSSLINE_NOISE = REGISTRATE
+            .item("crossline_noise", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/crossline_noise")))
+            .register();
+
+//越线阿托斯双料
+public static final ItemEntry<BeerItem> CROSSLINE_ATHOC = REGISTRATE
+            .item("crossline_athoc", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/crossline_athoc")))
+            .register();
+
+//奥里尔白桃特酿
+public static final ItemEntry<BeerItem> ORIEL_CUVEE_PERSICA = REGISTRATE
+            .item("oriel_cuvee_persica", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/oriel_cuvee_persica")))
+            .register();
+
+//酒花流氓暗潮
+public static final ItemEntry<BeerItem> HOP_HOOLIGANS_DARK_SWARM = REGISTRATE
+            .item("hop_hooligans_dark_swarm", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/hop_hooligans_dark_swarm")))
+            .register();
+
+//扎加努阿多尼斯淡色艾尔
+public static final ItemEntry<BeerItem> ZAGANU_ADONIS_PALE_ALE = REGISTRATE
+            .item("zaganu_adonis_pale_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/zaganu_adonis_pale_ale")))
+            .register();
+
+//希尔斯甜菜之心
+public static final ItemEntry<BeerItem> HILLS_HEART_BEET = REGISTRATE
+            .item("hills_heart_beet", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/hills_heart_beet")))
+            .register();
+
+//希尔斯双重烟熏啤酒
+public static final ItemEntry<BeerItem> HILLS_DOUBLE_RAUCH = REGISTRATE
+            .item("hills_double_rauch", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/hills_double_rauch")))
+            .register();
+
+//多格玛塞尔维亚桶陈七号
+public static final ItemEntry<BeerItem> DOGMA_SERBIAN_BARRELS_NO_7 = REGISTRATE
+            .item("dogma_serbian_barrels_no_7", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/dogma_serbian_barrels_no_7")))
+            .register();
+
+//卡比内特蓝调
+public static final ItemEntry<BeerItem> KABINET_PLAVO = REGISTRATE
+            .item("kabinet_plavo", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/kabinet_plavo")))
+            .register();
+
+//布尔洛格宁城戈泽
+public static final ItemEntry<BeerItem> BRLOG_NINSKA_GOSE = REGISTRATE
+            .item("brlog_ninska_gose", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/brlog_ninska_gose")))
+            .register();
+
+//梅德韦德格勒格里奇女巫
+public static final ItemEntry<BeerItem> MEDVEDGRAD_GRICKA_VJESTICA = REGISTRATE
+            .item("medvedgrad_gricka_vjestica", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/medvedgrad_gricka_vjestica")))
+            .register();
+
+//落水狗孤狼 IPA
+public static final ItemEntry<BeerItem> RESERVOIR_DOGS_LONE_WOLF = REGISTRATE
+            .item("reservoir_dogs_lone_wolf", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/reservoir_dogs_lone_wolf")))
+            .register();
+
+//洛比克迪夫亚克皮尔森
+public static final ItemEntry<BeerItem> LOBIK_DIVJAK = REGISTRATE
+            .item("lobik_divjak", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/lobik_divjak")))
+            .register();
+
+//戈尔什塔克博里斯拉夫
+public static final ItemEntry<BeerItem> GORSTAK_BORISLAV = REGISTRATE
+            .item("gorstak_borislav", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/gorstak_borislav")))
+            .register();
+
+//猛犸果宾治啤酒
+public static final ItemEntry<BeerItem> MAMMUT_PUNCH = REGISTRATE
+            .item("mammut_punch", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/mammut_punch")))
+            .register();
+
+//斯科普里小麦白啤
+public static final ItemEntry<BeerItem> SKOPSKO_WEISS = REGISTRATE
+            .item("skopsko_weiss", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/skopsko_weiss")))
+            .register();
+
+//科尔察黑拉格
+public static final ItemEntry<BeerItem> BIRRA_KORCA_E_ZEZE = REGISTRATE
+            .item("birra_korca_e_zeze", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/birra_korca_e_zeze")))
+            .register();
+
+//佩亚淡色拉格
+public static final ItemEntry<BeerItem> PEJA_BEER_HELLES = REGISTRATE
+            .item("peja_beer_helles", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/peja_beer_helles")))
+            .register();
+
+//索菲亚酸小麦
+public static final ItemEntry<BeerItem> SOFIISKI_WEISSE = REGISTRATE
+            .item("sofiiski_weisse", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/sofiiski_weisse")))
+            .register();
+
+//乔彭古法香草啤
+public static final ItemEntry<BeerItem> JOPEN_KOYT = REGISTRATE
+            .item("jopen_koyt", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/jopen_koyt")))
+            .register();
+
+//韦克燕麦啤
+public static final ItemEntry<BeerItem> DE_WIJKSE_DIKKE = REGISTRATE
+            .item("de_wijkse_dikke", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/de_wijkse_dikke")))
+            .register();
+
+//俄狄浦斯泰式香料三料
+public static final ItemEntry<BeerItem> OEDIPUS_THAI_THAI = REGISTRATE
+            .item("oedipus_thai_thai", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/oedipus_thai_thai")))
+            .register();
+
+//特塞尔浪花深色小麦
+public static final ItemEntry<BeerItem> TEXELS_SKUUMKOPPE = REGISTRATE
+            .item("texels_skuumkoppe", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/texels_skuumkoppe")))
+            .register();
+
+//拉特拉普伊西多尔
+public static final ItemEntry<BeerItem> LA_TRAPPE_ISIDOR = REGISTRATE
+            .item("la_trappe_isidor", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/la_trappe_isidor")))
+            .register();
+
+//乌尔达勒荞麦琥珀啤
+public static final ItemEntry<BeerItem> OURDALLER_WELLEN = REGISTRATE
+            .item("ourdaller_wellen", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/ourdaller_wellen")))
+            .register();
+
+//乌尔达勒卡雷尔黑麦啤
+public static final ItemEntry<BeerItem> OURDALLER_KAREL = REGISTRATE
+            .item("ourdaller_karel", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/ourdaller_karel")))
+            .register();
+
+//巴廷三果啤
+public static final ItemEntry<BeerItem> BATTIN_FRUITEE = REGISTRATE
+            .item("battin_fruitee", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/battin_fruitee")))
+            .register();
+
+//扭猫宝石红桶陈三料
+public static final ItemEntry<BeerItem> TWISTED_CAT_RUBY_BARREL_AGED_TRIPLE_ALE = REGISTRATE
+            .item("twisted_cat_ruby_barrel_aged_triple_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/twisted_cat_ruby_barrel_aged_triple_ale")))
+            .register();
+
+//扭猫迪德朗日皮尔森
+public static final ItemEntry<BeerItem> TWISTED_CAT_DIDDELENGER_PILS = REGISTRATE
+            .item("twisted_cat_diddelenger_pils", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/twisted_cat_diddelenger_pils")))
+            .register();
+
+//磨石鼠尾草金艾尔
+public static final ItemEntry<BeerItem> BFM_LA_MEULE = REGISTRATE
+            .item("bfm_la_meule", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/bfm_la_meule")))
+            .register();
+
+//恰奥提契诺栗子啤
+public static final ItemEntry<BeerItem> CIAO_CASTEGNA = REGISTRATE
+            .item("ciao_castegna", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/ciao_castegna")))
+            .register();
+
+//阿彭策尔未过滤汉麻花啤
+public static final ItemEntry<BeerItem> APPENZELLER_HANFBLUETE_NATURTRUEB = REGISTRATE
+            .item("appenzeller_hanfbluete_naturtrueb", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/appenzeller_hanfbluete_naturtrueb")))
+            .register();
+
+//圣好狗修道院
+public static final ItemEntry<BeerItem> BFM_LABBAYE_DE_SAINT_BON_CHIEN = REGISTRATE
+            .item("bfm_labbaye_de_saint_bon_chien", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/bfm_labbaye_de_saint_bon_chien")))
+            .register();
+
+//奇林山泉琥珀艾尔
+public static final ItemEntry<BeerItem> TSCHLIN_AMBRA = REGISTRATE
+            .item("tschlin_ambra", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/tschlin_ambra")))
+            .register();
+
+//莱特拉红南瓜啤
+public static final ItemEntry<BeerItem> LETRA_RED_PUMPKIN = REGISTRATE
+            .item("letra_red_pumpkin", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/letra_red_pumpkin")))
+            .register();
+
+//双鸦莫斯卡特桶陈金艾尔
+public static final ItemEntry<BeerItem> DOIS_CORVOS_HORACIO_MUSCATEER = REGISTRATE
+            .item("dois_corvos_horacio_muscateer", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/dois_corvos_horacio_muscateer")))
+            .register();
+
+//珊瑚托尼卡世涛
+public static final ItemEntry<BeerItem> CORAL_TONICA = REGISTRATE
+            .item("coral_tonica", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/coral_tonica")))
+            .register();
+
+//梅洛阿布雷乌特酿
+public static final ItemEntry<BeerItem> MELO_ABREU_ESPECIAL = REGISTRATE
+            .item("melo_abreu_especial", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/melo_abreu_especial")))
+            .register();
+
+//超级博克 1927 橡木熟成拉格
+public static final ItemEntry<BeerItem> SUPER_BOCK_SELECAO_1927_BARREL_AGED_PREMIUM_LAGER = REGISTRATE
+            .item("super_bock_selecao_1927_barrel_aged_premium_lager", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/super_bock_selecao_1927_barrel_aged_premium_lager")))
+            .register();
+
+//尚布雷仙人掌果多汁 IPA
+public static final ItemEntry<BeerItem> LORD_CHAMBRAY_PRICKLY_PEAR_JUICY_IPA = REGISTRATE
+            .item("lord_chambray_prickly_pear_juicy_ipa", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/lord_chambray_prickly_pear_juicy_ipa")))
+            .register();
+
+//尚布雷甜瓜岛戈泽
+public static final ItemEntry<BeerItem> LORD_CHAMBRAY_CANTALOUPE_ISLAND_GOZE = REGISTRATE
+            .item("lord_chambray_cantaloupe_island_goze", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/lord_chambray_cantaloupe_island_goze")))
+            .register();
+
+//尚布雷圣布拉斯 IPA
+public static final ItemEntry<BeerItem> LORD_CHAMBRAY_SAN_BLAS = REGISTRATE
+            .item("lord_chambray_san_blas", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/lord_chambray_san_blas")))
+            .register();
+
+//法森斯乳糖世涛
+public static final ItemEntry<BeerItem> FARSONS_LACTO_MILK_STOUT = REGISTRATE
+            .item("farsons_lacto_milk_stout", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/farsons_lacto_milk_stout")))
+            .register();
+
+//奇斯克拉格
+public static final ItemEntry<BeerItem> CISK_LAGER = REGISTRATE
+            .item("cisk_lager", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/cisk_lager")))
+            .register();
+
+//阿利瓦里亚蜜橘圣诞奇迹
+public static final ItemEntry<BeerItem> ALIVARIA_KALYADNY_TSUD_WITH_TANGERINE = REGISTRATE
+            .item("alivaria_kalyadny_tsud_with_tangerine", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/alivaria_kalyadny_tsud_with_tangerine")))
+            .register();
+
+//阿利瓦里亚番茄戈泽
+public static final ItemEntry<BeerItem> ALIVARIA_KRAUT_TOMATO_GOSE = REGISTRATE
+            .item("alivaria_kraut_tomato_gose", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/alivaria_kraut_tomato_gose")))
+            .register();
+
+//阿利瓦里亚樱桃艾尔
+public static final ItemEntry<BeerItem> ALIVARIA_KRAUT_CHERRY_ALE = REGISTRATE
+            .item("alivaria_kraut_cherry_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/alivaria_kraut_cherry_ale")))
+            .register();
+
+//利达古堡
+public static final ItemEntry<BeerItem> LIDSKOE_STARY_ZAMOK = REGISTRATE
+            .item("lidskoe_stary_zamok", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/lidskoe_stary_zamok")))
+            .register();
+
+//哈斯萨布罗蓝调
+public static final ItemEntry<BeerItem> HAS_BREW_HOP_BLUES_SABRO = REGISTRATE
+            .item("has_brew_hop_blues_sabro", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/has_brew_hop_blues_sabro")))
+            .register();
+
+//扎沃德血腥玛丽
+public static final ItemEntry<BeerItem> ZAVOD_BLOODY_MARY = REGISTRATE
+            .item("zavod_bloody_mary", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/zavod_bloody_mary")))
+            .register();
+
+//波罗的海六号波特
+public static final ItemEntry<BeerItem> BALTIKA_NO_6_PORTER = REGISTRATE
+            .item("baltika_no_6_porter", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/baltika_no_6_porter")))
+            .register();
+
+//日古廖夫啤酒
+public static final ItemEntry<BeerItem> ZHIGULEVSKOYE = REGISTRATE
+            .item("zhigulevskoye", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/zhigulevskoye")))
+            .register();
+
+//乔斯原子洗衣房 IPA
+public static final ItemEntry<BeerItem> JAWS_ATOMNAYA_PRACHECHNAYA = REGISTRATE
+            .item("jaws_atomnaya_prachechnaya", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/jaws_atomnaya_prachechnaya")))
+            .register();
+
+//AF 酿造脑叶切除 2026
+public static final ItemEntry<BeerItem> AF_BREW_LOBOTOMY_2026 = REGISTRATE
+            .item("af_brew_lobotomy_2026", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/af_brew_lobotomy_2026")))
+            .register();
+
+//齐帕云杉树下
+public static final ItemEntry<BeerItem> TSYPA_PID_SMEREKOV = REGISTRATE
+            .item("tsypa_pid_smerekov", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/tsypa_pid_smerekov")))
+            .register();
+
+//乌曼乌克兰金艾尔
+public static final ItemEntry<BeerItem> UMANPIVO_UKRAINIAN_GOLDEN_ALE = REGISTRATE
+            .item("umanpivo_ukrainian_golden_ale", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/umanpivo_ukrainian_golden_ale")))
+            .register();
+
+//利沃夫圣诞啤
+public static final ItemEntry<BeerItem> LVIVSKE_RIZDVYANE = REGISTRATE
+            .item("lvivske_rizdvyane", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/lvivske_rizdvyane")))
+            .register();
+
+//奥博隆天鹅绒黑啤
+public static final ItemEntry<BeerItem> OBOLON_VELVET = REGISTRATE
+            .item("obolon_velvet", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/obolon_velvet")))
+            .register();
+
+//乌曼蜂蜜啤
+public static final ItemEntry<BeerItem> UMANSKE_HONEY = REGISTRATE
+            .item("umanske_honey", BeerItem::new)
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationMod(2.3f)
+                    .build()))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/drink/beer/umanske_honey")))
+            .register();
+
 //饮料
 public static final ItemEntry<NoneDrink> ORANGE_JUICE = REGISTRATE
             .item("orange_juice", NoneDrink::new)

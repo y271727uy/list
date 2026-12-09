@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "list:item/food/drink/beer/birra_korca_e_zeze"
+  }
+}

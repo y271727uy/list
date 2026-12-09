@@ -1,0 +1,36 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "kaleidoscope_tavern"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "vinery:cherry"
+    }
+  ],
+  "type": "kaleidoscope_tavern:barrel",
+  "fluid": "brewinandchewin:beer",
+  "ingredients": [
+    {
+      "item": "vinery:cherry"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "list:hops"
+    }
+  ],
+  "carrier": {
+    "item": "brewinandchewin:tankard"
+  },
+  "result": {
+    "item": "list:alivaria_kraut_cherry_ale"
+  },
+  "unit_time": 9000
+}

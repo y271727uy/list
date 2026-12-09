@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "kaleidoscope_tavern"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ],
+  "type": "kaleidoscope_tavern:barrel",
+  "fluid": "brewinandchewin:beer",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "list:licorice_root"
+    },
+    {
+      "tag": "list:hops"
+    }
+  ],
+  "carrier": {
+    "item": "brewinandchewin:tankard"
+  },
+  "result": {
+    "item": "list:tschlin_ambra"
+  },
+  "unit_time": 9000
+}

@@ -1,0 +1,32 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "kaleidoscope_tavern"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ],
+  "type": "kaleidoscope_tavern:barrel",
+  "fluid": "brewinandchewin:beer",
+  "ingredients": [
+    {
+      "item": "list:havana_chili"
+    },
+    {
+      "item": "list:baked_cocoa_beans"
+    },
+    {
+      "tag": "list:hops"
+    }
+  ],
+  "carrier": {
+    "item": "brewinandchewin:tankard"
+  },
+  "result": {
+    "item": "list:verdi_imperial_stout"
+  },
+  "unit_time": 12000
+}

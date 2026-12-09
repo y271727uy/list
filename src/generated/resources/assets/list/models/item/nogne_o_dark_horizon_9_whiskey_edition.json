@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "list:item/food/drink/beer/nogne_o_dark_horizon_9_whiskey_edition"
+  }
+}

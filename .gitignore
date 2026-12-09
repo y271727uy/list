@@ -28,3 +28,4 @@ repo
 src/generated/resources/.cache/
 .vs/
 refar/
+gradle/

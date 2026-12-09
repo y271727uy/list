@@ -2,6 +2,8 @@ package com.list.block.crop.rice;
 
 import com.list.block.crop.CommonDoubleCrop;
 import com.list.all.ModBlocks;
+import com.tterrag.registrate.providers.DataGenContext;
+import com.tterrag.registrate.providers.RegistrateBlockstateProvider;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -26,15 +28,24 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraftforge.common.PlantType;
+import net.minecraftforge.client.model.generators.ConfiguredModel;
 
 import javax.annotation.Nullable;
+import java.util.function.Supplier;
 
 public class UplandRiceBlock extends BushBlock implements BonemealableBlock {
     public static final IntegerProperty AGE = BlockStateProperties.AGE_3;
     public static final BooleanProperty SUPPORTING = BooleanProperty.create("supporting");
 
+    private final Supplier<UplandRicePaniclesBlock> panicles;
+
     public UplandRiceBlock(Properties properties) {
+        this(properties, () -> ModBlocks.UPLAND_RICE_PANICLES.get());
+    }
+
+    public UplandRiceBlock(Properties properties, Supplier<UplandRicePaniclesBlock> panicles) {
         super(properties);
+        this.panicles = panicles;
         this.registerDefaultState(this.defaultBlockState().setValue(AGE, 0).setValue(SUPPORTING, false));
     }
 
@@ -107,7 +118,7 @@ public class UplandRiceBlock extends BushBlock implements BonemealableBlock {
                 float chance = 10.0F;
                 if (net.minecraftforge.common.ForgeHooks.onCropsGrowPre(level, pos, state, random.nextInt((int) (25.0F / chance) + 1) == 0)) {
                     if (age == this.getMaxAge()) {
-                        UplandRicePaniclesBlock upper = (UplandRicePaniclesBlock) ModBlocks.UPLAND_RICE_PANICLES.get();
+                        UplandRicePaniclesBlock upper = this.panicles.get();
                         if (upper.defaultBlockState().canSurvive(level, pos.above()) && level.isEmptyBlock(pos.above())) {
                             level.setBlockAndUpdate(pos.above(), upper.defaultBlockState());
                             net.minecraftforge.common.ForgeHooks.onCropsGrowPost(level, pos, state);
@@ -127,12 +138,12 @@ public class UplandRiceBlock extends BushBlock implements BonemealableBlock {
             return true;
         }
 
+        UplandRicePaniclesBlock upper = this.panicles.get();
         BlockState upperState = level.getBlockState(pos.above());
-        if (upperState.getBlock() instanceof UplandRicePaniclesBlock) {
-            return !((UplandRicePaniclesBlock) upperState.getBlock()).isMaxAge(upperState);
+        if (upperState.is(upper)) {
+            return !upper.isMaxAge(upperState);
         }
 
-        UplandRicePaniclesBlock upper = (UplandRicePaniclesBlock) ModBlocks.UPLAND_RICE_PANICLES.get();
         return upper.defaultBlockState().canSurvive(level, pos.above()) && level.isEmptyBlock(pos.above());
     }
 
@@ -148,7 +159,7 @@ public class UplandRiceBlock extends BushBlock implements BonemealableBlock {
     @Override
     public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state) {
         BlockState top = level.getBlockState(pos.above());
-        UplandRicePaniclesBlock upper = (UplandRicePaniclesBlock) ModBlocks.UPLAND_RICE_PANICLES.get();
+        UplandRicePaniclesBlock upper = this.panicles.get();
         int ageGrowth = CommonDoubleCrop.clampAge(CommonDoubleCrop.getAge(state, this.getAgeProperty()) + this.getBonemealAgeIncrease(level), 7);
         if (ageGrowth <= this.getMaxAge()) {
             level.setBlockAndUpdate(pos, CommonDoubleCrop.withAge(state, this.getAgeProperty(), ageGrowth));
@@ -178,7 +189,7 @@ public class UplandRiceBlock extends BushBlock implements BonemealableBlock {
 
     @Override
     public ItemStack getCloneItemStack(BlockGetter level, BlockPos pos, BlockState state) {
-        return new ItemStack(ModBlocks.UPLAND_RICE.get().asItem());
+        return new ItemStack(this.asItem());
     }
 
 
@@ -192,12 +203,25 @@ public class UplandRiceBlock extends BushBlock implements BonemealableBlock {
     }
 
     public boolean isSupportingRiceUpper(BlockState topState) {
-        return topState.getBlock() == ModBlocks.UPLAND_RICE_PANICLES.get();
+        return topState.is(this.panicles.get());
     }
 
     @Override
     public PushReaction getPistonPushReaction(BlockState state) {
         return PushReaction.DESTROY;
+    }
+
+    public static void blockstate(DataGenContext<Block, ? extends UplandRiceBlock> ctx, RegistrateBlockstateProvider provider) {
+        String folder = "block/crop/grow/" + ctx.getName() + "/";
+        provider.getVariantBuilder(ctx.get()).forAllStates(state -> {
+            int age = state.getValue(AGE);
+            String model = age == ctx.get().getMaxAge() && state.getValue(SUPPORTING)
+                    ? "rice_supporting" : "rice_stage" + age;
+            String path = folder + model;
+            return ConfiguredModel.builder()
+                    .modelFile(provider.models().cross(path, provider.modLoc(path)).renderType("cutout"))
+                    .build();
+        });
     }
 }
 

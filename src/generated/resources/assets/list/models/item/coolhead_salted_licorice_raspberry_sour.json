@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "list:item/food/drink/beer/coolhead_salted_licorice_raspberry_sour"
+  }
+}

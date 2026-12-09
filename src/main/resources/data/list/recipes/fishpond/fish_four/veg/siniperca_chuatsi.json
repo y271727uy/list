@@ -2,7 +2,7 @@
   "type": "list:fish_pond",
   "ingredients": [
     {
-      "item": "list:mandarin_fish_egg"
+      "item": "list:siniperca_chuatsi_egg"
     },
     {
       "tag": "list:advanced_feed"
@@ -17,12 +17,12 @@
     {
       "count": 1,
       "chance": 0.50,
-      "item": "list:mandarin_fish_egg"
+      "item": "list:siniperca_chuatsi_egg"
     },
     {
       "count": 1,
       "chance": 0.50,
-      "item": "list:mandarin_fish_egg"
+      "item": "list:siniperca_chuatsi_egg"
     }
   ],
   "time": 3200

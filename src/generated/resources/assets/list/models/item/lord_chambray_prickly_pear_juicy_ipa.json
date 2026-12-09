@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "list:item/food/drink/beer/lord_chambray_prickly_pear_juicy_ipa"
+  }
+}

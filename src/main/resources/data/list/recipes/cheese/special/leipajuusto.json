@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "meadow"
+    }
+  ],
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "meadow:cheese_block"
+  },
+  "result": "list:leipajuusto_cheese_wheel"
+}

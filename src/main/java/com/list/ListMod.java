@@ -44,6 +44,7 @@ public class ListMod
         ModCreativeModeTabs.register(modEventBus);
         ModMenus.register();
         ModRecipes.register(modEventBus);
+        com.list.loot.ModLoot.register(modEventBus);
         //FishGroupRegistry.register(modEventBus);
         
         modEventBus.addListener(this::commonSetup);

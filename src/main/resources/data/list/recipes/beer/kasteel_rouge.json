@@ -1,0 +1,39 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "vinery:cherry"
+    }
+  ],
+  "basefluid": {
+    "count": 1000,
+    "fluid": "minecraft:water"
+  },
+  "experience": 1.0,
+  "fermentingtime": 24000,
+  "ingredients": [
+    {
+      "item": "vinery:cherry"
+    },
+    {
+      "item": "list:malted_bread_toast"
+    },
+    {
+      "tag": "list:hops"
+    },
+    {
+      "item": "brewinandchewin:beer"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "count": 1,
+    "item": "list:kasteel_rouge"
+  },
+  "temperature": 4
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "list:item/food/cheese/vacherin_mont_dor_cheese_wheel"
+  }
+}

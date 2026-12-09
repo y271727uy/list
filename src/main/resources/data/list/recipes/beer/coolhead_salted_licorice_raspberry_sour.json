@@ -1,0 +1,35 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ],
+  "basefluid": {
+    "count": 1000,
+    "fluid": "minecraft:water"
+  },
+  "experience": 1.0,
+  "fermentingtime": 18000,
+  "ingredients": [
+    {
+      "item": "list:american_raspberry"
+    },
+    {
+      "item": "list:licorice_root"
+    },
+    {
+      "tag": "list:hops"
+    },
+    {
+      "item": "brewinandchewin:beer"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "count": 1,
+    "item": "list:coolhead_salted_licorice_raspberry_sour"
+  },
+  "temperature": 5
+}

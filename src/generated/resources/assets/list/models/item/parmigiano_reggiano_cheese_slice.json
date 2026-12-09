@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "list:item/food/cheese/parmigiano_reggiano_cheese_slice"
+  }
+}

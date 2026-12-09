@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "list:lactobacillus_pentosis_petri_dish",
+    "list:bifidobacterium_petri_dish",
+    {
+      "id": "manors_bounty:yogurt",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "list:fish_pond",
+  "ingredients": [
+    {
+      "item": "list:stichopus_herrmanni_egg"
+    },
+    {
+      "tag": "list:sea_veg"
+    }
+  ],
+  "isLava": false,
+  "results": [
+    {
+      "count": 1,
+      "item": "list:stichopus_herrmanni"
+    },
+    {
+      "count": 1,
+      "chance": 0.05,
+      "item": "list:stichopus_herrmanni_egg"
+    }
+  ],
+  "time": 3600
+}

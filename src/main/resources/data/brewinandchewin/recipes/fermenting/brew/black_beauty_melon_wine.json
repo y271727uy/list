@@ -7,7 +7,7 @@
     }
   ],
   "basefluid": {
-    "count": 1000,
+    "count": 500,
     "fluid": "minecraft:water"
   },
   "experience": 0.6,
@@ -17,10 +17,10 @@
       "item": "minecraft:glass_bottle"
     },
     {
-      "item": "list:black_beauty_melon"
+      "item": "list:black_beauty_melon_slice"
     },
     {
-      "item": "list:black_beauty_melon"
+      "item": "list:black_beauty_melon_slice"
     },
     {
       "item": "minecraft:sugar"

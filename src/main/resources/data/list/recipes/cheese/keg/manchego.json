@@ -1,0 +1,36 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "meadow"
+    }
+  ],
+  "experience": 1.0,
+  "fermentingtime": 18000,
+  "ingredients": [
+    {
+      "item": "meadow:sheep_cheese_block"
+    },
+    {
+      "tag": "list:cheese_cultures/lactic"
+    },
+    {
+      "tag": "list:cheese_salt"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "item": "list:manchego_cheese_wheel"
+  },
+  "temperature": 3,
+  "basefluid": {
+    "count": 250,
+    "fluid": "minecraft:water"
+  }
+}

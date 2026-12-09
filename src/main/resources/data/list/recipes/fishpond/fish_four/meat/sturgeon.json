@@ -1,0 +1,29 @@
+{
+  "type": "list:fish_pond",
+  "ingredients": [
+    {
+      "item": "list:sturgeon_egg"
+    },
+    {
+      "tag": "list:advanced_meat_feed"
+    }
+  ],
+  "isLava": false,
+  "results": [
+    {
+      "count": 1,
+      "item": "list:sturgeon"
+    },
+    {
+      "count": 1,
+      "chance": 0.5,
+      "item": "list:sturgeon_egg"
+    },
+    {
+      "count": 1,
+      "chance": 0.5,
+      "item": "list:sturgeon_egg"
+    }
+  ],
+  "time": 4800
+}

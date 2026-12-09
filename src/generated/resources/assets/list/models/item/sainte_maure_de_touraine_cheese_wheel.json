@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "list:item/food/cheese/sainte_maure_de_touraine_cheese_wheel"
+  }
+}

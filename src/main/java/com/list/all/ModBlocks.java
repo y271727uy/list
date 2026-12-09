@@ -17,11 +17,13 @@ import com.list.block.crop.CommonDesertCrop;
 import com.list.block.crop.CommonTallEightStageCrop;
 import com.list.block.crop.CommonEightStageRegrowCrop;
 import com.list.block.crop.CommonMelonBlock;
+import com.list.block.crop.CommonSixStageCrop;
 import com.list.block.crop.CommonSixStageRegrowCrop;
 import com.list.block.crop.CommonTallRegrowCrop;
 import net.minecraft.world.level.block.AttachedStemBlock;
 import net.minecraft.world.level.block.StemBlock;
 import com.list.block.crop.CommonFourStageCrop;
+import com.list.block.crop.CommonFiveStageCrop;
 import com.list.block.crop.CommonRegrowCrop;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.food.Foods;
@@ -29,6 +31,7 @@ import net.minecraft.world.item.ItemNameBlockItem;
 import net.minecraft.world.item.Rarity;
 import com.list.block.crop.rice.UplandRiceBlock;
 import com.list.block.crop.rice.UplandRicePaniclesBlock;
+import com.list.block.crop.rice.WaterRiceBlock;
 import com.list.item.crop.UplandRiceSeedsItem;
 import com.tterrag.registrate.util.entry.BlockEntry;
 import net.minecraft.tags.BlockTags;
@@ -67,6 +70,7 @@ import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraftforge.common.Tags;
+import vectorwing.farmersdelight.common.item.RiceItem;
 
 import java.util.function.Supplier;
 
@@ -171,6 +175,31 @@ public class ModBlocks {
                     .modelForState().modelFile(provider.models().getExistingFile(provider.modLoc("block/crop/grow/upland_rice/rice_panicles_stage3"))).addModel())
             .register();
 
+    public static final BlockEntry<WaterRiceBlock> LONG_GRAIN_RICE = REGISTRATE
+            .listBLock("long_grain_rice", p -> new WaterRiceBlock(p, () -> ModBlocks.LONG_GRAIN_RICE_PANICLES.get()))
+            .initialProperties(() -> Blocks.WHEAT)
+            .properties(p -> p.noOcclusion().randomTicks())
+            .item(RiceItem::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/gtfo/crop/long_grain_rice")))
+            .build()
+            .blockstate(UplandRiceBlock::blockstate)
+            .recipe((ctx, provider) -> {
+                Item panicle = ModItems.LONG_GRAIN_RICE_PANICLE.get();
+                ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, ctx.get().asItem())
+                        .requires(panicle)
+                        .unlockedBy("has_panicle", InventoryChangeTrigger.TriggerInstance.hasItems(panicle))
+                        .save(provider, ListMod.rl("long_grain_rice_from_panicle"));
+            })
+            .register();
+
+    public static final BlockEntry<UplandRicePaniclesBlock> LONG_GRAIN_RICE_PANICLES = REGISTRATE
+            .listBLock("long_grain_rice_panicles", p -> new UplandRicePaniclesBlock(p, () -> ModBlocks.LONG_GRAIN_RICE.get()))
+            .initialProperties(() -> Blocks.WHEAT)
+            .properties(p -> p.noOcclusion().randomTicks())
+            .blockstate((ctx, provider) -> UplandRicePaniclesBlock.blockstate(ctx, provider, "long_grain_rice"))
+            .loot((tables, block) -> UplandRicePaniclesBlock.maturePanicleLoot(tables, block, ModItems.LONG_GRAIN_RICE_PANICLE.get()))
+            .register();
+
 //红洋葱
     public static final BlockEntry<CommonFourStageCrop> RED_ONION = REGISTRATE
             .listBLock("red_onion", CommonFourStageCrop::new)
@@ -247,6 +276,16 @@ public class ModBlocks {
             registerRootCrop("pinto_gold", "item/food/gtfo/crop", Foods.POTATO);
     public static final BlockEntry<CommonFourStageCrop> RED_LA_SODA =
             registerRootCrop("red_la_soda", "item/food/gtfo/crop", Foods.POTATO);
+    public static final BlockEntry<CommonFiveStageCrop> PURPLE_SWEET_POTATO = REGISTRATE
+            .listBLock("purple_sweet_potato", CommonFiveStageCrop::new)
+            .initialProperties(() -> Blocks.WHEAT)
+            .item(ItemNameBlockItem::new)
+            .properties(p -> p.food(Foods.POTATO))
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/food/gtfo/crop/purple_sweet_potato")))
+            .build()
+            .blockstate(CommonFourStageCrop::blockstate)
+            .loot(CommonFourStageCrop::loot)
+            .register();
 
     private static BlockEntry<CommonFourStageCrop> registerRootCrop(String name, String itemTextureFolder, FoodProperties food) {
         return REGISTRATE.listBLock(name, CommonFourStageCrop::new)
@@ -482,6 +521,16 @@ public class ModBlocks {
             .build()
             .blockstate(CommonTallRegrowCrop::tallBlockstate)
             .loot(CommonTallRegrowCrop::tallLoot)
+            .register();
+
+    public static final BlockEntry<CommonSixStageCrop> GEMBERRY = REGISTRATE
+            .listBLock("gemberry", p -> new CommonSixStageCrop(p, () -> ModItems.GEMBERRY.get()))
+            .initialProperties(() -> Blocks.WHEAT)
+            .item("gemberry_seeds", ItemNameBlockItem::new)
+            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("block/crop/seeds/gemberry_seeds")))
+            .build()
+            .blockstate(CommonFourStageCrop::crossBlockstate)
+            .loot(CommonFourStageCrop::loot)
             .register();
 
 //意大利长黄瓜（六阶段可重复采摘，采摘后回退到第 4 阶段 age 3；自带物品为种子，产物为 ModItems.CETRIOLO_IUNGO）

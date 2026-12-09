@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "list:mimolette_cheese_wheel"
+    }
+  ],
+  "result": [
+    {
+      "item": "list:mimolette_cheese_slice",
+      "count": 4,
+      "chance": 1.0
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_panicle": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "list:long_grain_rice_panicle"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "list:long_grain_rice_from_panicle"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_panicle",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "list:long_grain_rice_from_panicle"
+    ]
+  },
+  "sends_telemetry_event": false
+}

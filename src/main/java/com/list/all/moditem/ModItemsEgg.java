@@ -25,8 +25,8 @@ public class ModItemsEgg {
             .model(ItemModelUtil::eggItemModel)
             .register();
 
-    public static final ItemEntry<EggItem> MANDARIN_FISH_EGG = REGISTRATE
-            .item("mandarin_fish_egg", p -> new EggItem(p, 0xFFD580))
+    public static final ItemEntry<EggItem> SINIPERCA_CHUATSI_EGG = REGISTRATE
+            .item("siniperca_chuatsi_egg", p -> new EggItem(p, 0xFFD580))
             .properties(p -> p.food(new FoodProperties.Builder()
                     .nutrition(1)
                     .saturationMod(0.3f)
@@ -1468,8 +1468,8 @@ public static final ItemEntry<EggItem> CRAYFISH_EGG = REGISTRATE
         .model(ItemModelUtil::eggItemModel)
         .register();
 
-    public static final ItemEntry<EggItem> TASMANIAN_GIANT_FRESHWATER_EGG = REGISTRATE
-            .item("tasmanian_giant_freshwater_egg", p -> new EggItem(p, 0xC2A878)) // khaki brown（黄褐）
+    public static final ItemEntry<EggItem> TASMANIAN_GIANT_FRESHWATER_CRAYFISH_EGG = REGISTRATE
+            .item("tasmanian_giant_freshwater_crayfish_egg", p -> new EggItem(p, 0xC2A878)) // khaki brown（黄褐）
             .properties(p -> p.food(new FoodProperties.Builder()
                     .nutrition(1)
                     .saturationMod(0.3f)
@@ -2108,6 +2108,182 @@ public static final ItemEntry<EggItem> CRAYFISH_EGG = REGISTRATE
                     .nutrition(1)
                     .saturationMod(0.3f)
                     .build()))
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 海螺卵
+    public static final ItemEntry<EggItem> CONCH_EGG = REGISTRATE
+            .item("conch_egg", p -> new EggItem(p, 0xD5B38A))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Conch Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 红罗非鱼卵
+    public static final ItemEntry<EggItem> RED_TILAPIA_EGG = REGISTRATE
+            .item("red_tilapia_egg", p -> new EggItem(p, 0xF2A796))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Red Tilapia Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 龙利鱼卵
+    public static final ItemEntry<EggItem> TONGUE_SOLE_EGG = REGISTRATE
+            .item("tongue_sole_egg", p -> new EggItem(p, 0xF0C891))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Tongue Sole Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 小丑鱼卵
+    public static final ItemEntry<EggItem> CLOWNFISH_EGG = REGISTRATE
+            .item("clownfish_egg", p -> new EggItem(p, 0xE88B2D))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Clownfish Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 蓝铁饼鱼卵
+    public static final ItemEntry<EggItem> BLUE_DISCUS_EGG = REGISTRATE
+            .item("blue_discus_egg", p -> new EggItem(p, 0xD2A456))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Blue Discus Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 蛇齿单线鱼卵
+    public static final ItemEntry<EggItem> LINGCOD_EGG = REGISTRATE
+            .item("lingcod_egg", p -> new EggItem(p, 0x77B7A4))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Lingcod Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 狮子鱼卵
+    public static final ItemEntry<EggItem> LIONFISH_EGG = REGISTRATE
+            .item("lionfish_egg", p -> new EggItem(p, 0xC597AB))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Lionfish Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 午夜鲤鱼卵
+    public static final ItemEntry<EggItem> MIDNIGHT_CARP_EGG = REGISTRATE
+            .item("midnight_carp_egg", p -> new EggItem(p, 0x5C4C8C))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Midnight Carp Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 午夜鱿鱼卵
+    public static final ItemEntry<EggItem> MIDNIGHT_SQUID_EGG = REGISTRATE
+            .item("midnight_squid_egg", p -> new EggItem(p, 0x8976B5))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Midnight Squid Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 紫刺参卵
+    public static final ItemEntry<EggItem> PURPLE_SEA_CUCUMBER_EGG = REGISTRATE
+            .item("purple_sea_cucumber_egg", p -> new EggItem(p, 0xC8A4CE))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Purple Sea Cucumber Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 红鲻鱼卵
+    public static final ItemEntry<EggItem> RED_MULLET_EGG = REGISTRATE
+            .item("red_mullet_egg", p -> new EggItem(p, 0xE7AA8C))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Red Mullet Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 赫氏刺参卵
+    public static final ItemEntry<EggItem> STICHOPUS_HERRMANNI_EGG = REGISTRATE
+            .item("stichopus_herrmanni_egg", p -> new EggItem(p, 0xC8BA87))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Herrmann's Sea Cucumber Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 黄貂鱼卵
+    public static final ItemEntry<EggItem> STINGRAY_EGG = REGISTRATE
+            .item("stingray_egg", p -> new EggItem(p, 0xA69D73))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Stingray Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 鲟鱼卵
+    public static final ItemEntry<EggItem> STURGEON_EGG = REGISTRATE
+            .item("sturgeon_egg", p -> new EggItem(p, 0x414B45))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Sturgeon Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 虎纹鳟鱼卵
+    public static final ItemEntry<EggItem> TIGER_TROUT_EGG = REGISTRATE
+            .item("tiger_trout_egg", p -> new EggItem(p, 0xD89B55))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Tiger Trout Egg")
+            .model(ItemModelUtil::eggItemModel)
+            .register();
+
+    // 澳大利亚红鳌鳌虾卵
+    public static final ItemEntry<EggItem> AUSTRALIA_CHERAX_QUADRICARINATUS_EGG = REGISTRATE
+            .item("australia_cherax_quadricarinatus_egg", p -> new EggItem(p, 0xB98A56))
+            .properties(p -> p.food(new FoodProperties.Builder()
+                    .nutrition(1)
+                    .saturationMod(0.3f)
+                    .build()))
+            .lang("Australian Redclaw Crayfish Egg")
             .model(ItemModelUtil::eggItemModel)
             .register();
 

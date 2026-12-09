@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "list:long_grain_rice_panicle"
+    }
+  ],
+  "result": {
+    "item": "list:long_grain_rice"
+  }
+}

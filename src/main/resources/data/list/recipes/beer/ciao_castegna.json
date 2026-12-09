@@ -1,0 +1,39 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "manors_bounty:cooked_chestnut"
+    }
+  ],
+  "basefluid": {
+    "count": 1000,
+    "fluid": "minecraft:water"
+  },
+  "experience": 1.0,
+  "fermentingtime": 18000,
+  "ingredients": [
+    {
+      "item": "manors_bounty:cooked_chestnut"
+    },
+    {
+      "item": "list:malted_bread"
+    },
+    {
+      "tag": "list:hops"
+    },
+    {
+      "item": "brewinandchewin:beer"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "count": 1,
+    "item": "list:ciao_castegna"
+  },
+  "temperature": 3
+}

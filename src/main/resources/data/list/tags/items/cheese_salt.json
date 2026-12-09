@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#forge:salt",
+      "required": false
+    },
+    {
+      "id": "#forge:salt2",
+      "required": false
+    },
+    {
+      "id": "#forge:salt_two",
+      "required": false
+    }
+  ]
+}

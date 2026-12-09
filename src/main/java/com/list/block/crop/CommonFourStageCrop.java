@@ -87,7 +87,7 @@ public class CommonFourStageCrop extends CommonPlantCrop {
 
 	@Override
 	protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-		builder.add(AGE);
+		builder.add(this.getAgeProperty());
 	}
 
 	// ---------- 数据生成 ----------
@@ -104,8 +104,9 @@ public class CommonFourStageCrop extends CommonPlantCrop {
 
 	private static void stageBlockstate(DataGenContext<Block, ? extends CommonFourStageCrop> ctx, RegistrateBlockstateProvider provider, boolean cross) {
 		String name = ctx.getName();
+		IntegerProperty age = ctx.get().getAgeProperty();
 		provider.getVariantBuilder(ctx.get()).forAllStates(state -> {
-			String path = "block/crop/grow/" + name + "/" + name + "_stage" + state.getValue(AGE);
+			String path = "block/crop/grow/" + name + "/" + name + "_stage" + state.getValue(age);
 			return ConfiguredModel.builder()
 				.modelFile((cross
 					? provider.models().cross(path, provider.modLoc(path))
@@ -122,7 +123,7 @@ public class CommonFourStageCrop extends CommonPlantCrop {
 	public static void loot(RegistrateBlockLootTables lt, CommonFourStageCrop block) {
 		ItemLike seed = block.getBaseSeedId();
 		LootItemBlockStatePropertyCondition.Builder mature = LootItemBlockStatePropertyCondition.hasBlockStateProperties(block)
-			.setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(AGE, MAX_AGE));
+			.setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(block.getAgeProperty(), block.getMaxAge()));
 		LootPool.Builder first = block.produce == null
 			? LootPool.lootPool().add(LootItem.lootTableItem(seed))
 			: LootPool.lootPool().add(AlternativesEntry.alternatives(
