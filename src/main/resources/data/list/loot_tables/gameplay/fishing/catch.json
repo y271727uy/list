@@ -956,38 +956,14 @@
         },
         {
           "type": "minecraft:item",
-          "name": "list:flying_fish",
-          "weight": 15,
+          "name": "list:deep-sea_stag_shrimp",
+          "weight": 5,
           "conditions": [
             {
-              "condition": "minecraft:any_of",
-              "terms": [
-                {
-                  "condition": "list:biome_check",
-                  "any_of": [
-                    "minecraft:warm_ocean",
-                    "minecraft:lukewarm_ocean",
-                    "minecraft:deep_lukewarm_ocean"
-                  ]
-                },
-                {
-                  "condition": "list:biome_check",
-                  "any_of": [
-                    "minecraft:ocean",
-                    "minecraft:deep_ocean",
-                    "minecraft:lukewarm_ocean",
-                    "minecraft:deep_lukewarm_ocean"
-                  ]
-                }
+              "condition": "list:biome_check",
+              "any_of": [
+                "#minecraft:is_deep_ocean"
               ]
-            },
-            {
-              "condition": "minecraft:time_check",
-              "period": 24000,
-              "value": {
-                "min": 0,
-                "max": 12000
-              }
             }
           ]
         },
