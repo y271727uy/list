@@ -210,6 +210,7 @@ dependencies {
 }
 
 jar {
+    from("COPYING", "COPYING.LESSER", "Additional Attributio.txt", "License.txt")
     // 移除Mixin配置
     // manifest.attributes([
     //         "MixinConfigs": "${mod_id}.mixins.json"

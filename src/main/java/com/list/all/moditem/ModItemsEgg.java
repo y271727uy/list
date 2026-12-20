@@ -1607,15 +1607,6 @@ public static final ItemEntry<EggItem> CRAYFISH_EGG = REGISTRATE
             .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish_egg/crustacean/shrimp/deep-sea_stag_shrimp_egg")))
             .register();
 
-    public static final ItemEntry<Item> VANNAMEI_SHRIMP_EGG = REGISTRATE
-            .item("vannamei_shrimp_egg", Item::new)
-            .properties(p -> p.food(new FoodProperties.Builder()
-                    .nutrition(1)
-                    .saturationMod(0.3f)
-                    .build()))
-            .model((ctx, provider) -> provider.generated(ctx::get, provider.modLoc("item/fish_egg/crustacean/shrimp/vannamei_shrimp_egg")))
-            .register();
-
     public static final ItemEntry<Item> MANTIS_SHRIMP_EGG = REGISTRATE
             .item("mantis_shrimp_egg", Item::new)
             .properties(p -> p.food(new FoodProperties.Builder()

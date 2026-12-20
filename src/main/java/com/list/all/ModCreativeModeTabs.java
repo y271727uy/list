@@ -439,7 +439,6 @@ public class ModCreativeModeTabs {
                     output.accept(ModItemsEgg.BLUE_LOBSTER_EGG.get());
                     output.accept(ModItemsEgg.MARBLED_LOBSTER_EGG.get());
                     output.accept(ModItemsEgg.DEEP_SEA_STAG_SHRIMP_EGG.get());
-                    output.accept(ModItemsEgg.VANNAMEI_SHRIMP_EGG.get());
                     output.accept(ModItemsEgg.MANTIS_SHRIMP_EGG.get());
                     output.accept(ModItemsEgg.RIVER_SHRIMP_EGG.get());
                     //output.accept(ModItems.海螺卵.get());
